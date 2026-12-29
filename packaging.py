@@ -104,6 +104,19 @@ class PackagingSpecification(sequence_ordered(), ModelSQL, ModelView):
     def default_contact_type():
         return 'none'
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.kind:
+            field = type(self).kind
+            parts.append(field.translated().__get__(self, type(self)))
+        if self.primary_material:
+            parts.append(self.primary_material)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('primary_material', *clause[1:])]
+
 
 class PackagingCompliance(sequence_ordered(), ModelSQL, ModelView):
     __name__ = 'supplier.compliance.packaging.compliance'
@@ -276,6 +289,18 @@ class PackagingCompliance(sequence_ordered(), ModelSQL, ModelView):
                             'status': 'pending',
                             }])
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.reference:
+            parts.append(self.reference)
+        if self.issue_date is not None:
+            parts.append(str(self.issue_date))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('reference', *clause[1:])]
+
 
 class PackagingComplianceVersion(sequence_ordered(), ModelSQL, ModelView):
     __name__ = 'supplier.compliance.packaging.compliance.version'
@@ -437,6 +462,14 @@ class PackagingComplianceVersion(sequence_ordered(), ModelSQL, ModelView):
                         'notes': current.notes,
                         })
             Compliance.write([compliance], values)
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.issue_date is not None:
+            parts.append(str(self.issue_date))
+        if self.review_date is not None:
+            parts.append(str(self.review_date))
+        return ' — '.join(parts) or super().get_rec_name(name)
 
 
 class PackagingMigrationTest(sequence_ordered(), ModelSQL, ModelView):
@@ -602,6 +635,22 @@ class PackagingMigrationTest(sequence_ordered(), ModelSQL, ModelView):
                             'migration_type': test.migration_type,
                             }])
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.laboratory:
+            parts.append(self.laboratory)
+        if self.report_number:
+            parts.append(self.report_number)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('laboratory', *clause[1:]),
+            ('report_number', *clause[1:]),
+            ]
+
 
 class PackagingMigrationTestVersion(sequence_ordered(), ModelSQL, ModelView):
     __name__ = 'supplier.compliance.packaging.migration_test.version'
@@ -760,3 +809,19 @@ class PackagingMigrationTestVersion(sequence_ordered(), ModelSQL, ModelView):
                         'notes': current.notes,
                         })
             MigrationTest.write([test], values)
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.laboratory:
+            parts.append(self.laboratory)
+        if self.report_number:
+            parts.append(self.report_number)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('laboratory', *clause[1:]),
+            ('report_number', *clause[1:]),
+            ]
