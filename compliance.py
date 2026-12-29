@@ -471,6 +471,22 @@ class ComplianceTemplateRequirement(sequence_ordered(), ModelSQL, ModelView):
                 template=self.template.rec_name,
                 requirement_type=self.requirement_type.rec_name))
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.template:
+            parts.append(self.template.rec_name)
+        if self.requirement_type:
+            parts.append(self.requirement_type.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('template.rec_name', *clause[1:]),
+            ('requirement_type.rec_name', *clause[1:]),
+            ]
+
 
 class ComplianceTemplateCertificate(sequence_ordered(), ModelSQL, ModelView):
     __name__ = 'supplier.compliance.template.certificate'
@@ -499,6 +515,22 @@ class ComplianceTemplateCertificate(sequence_ordered(), ModelSQL, ModelView):
                 'supplier_compliance.msg_compliance_template_certificate_duplicate',
                 template=self.template.rec_name,
                 scheme=self.scheme.rec_name))
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.template:
+            parts.append(self.template.rec_name)
+        if self.scheme:
+            parts.append(self.scheme.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('template.rec_name', *clause[1:]),
+            ('scheme.rec_name', *clause[1:]),
+            ]
 
 
 class ComplianceTemplateFoodAnalysis(sequence_ordered(), ModelSQL, ModelView):
@@ -530,6 +562,22 @@ class ComplianceTemplateFoodAnalysis(sequence_ordered(), ModelSQL, ModelView):
                 template=self.template.rec_name,
                 analysis_type=self.analysis_type))
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.template:
+            parts.append(self.template.rec_name)
+        if self.analysis_type:
+            parts.append(self.analysis_type)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('template.rec_name', *clause[1:]),
+            ('analysis_type', *clause[1:]),
+            ]
+
 
 class ComplianceTemplatePackagingCompliance(
         sequence_ordered(), ModelSQL, ModelView):
@@ -544,6 +592,22 @@ class ComplianceTemplatePackagingCompliance(
         help='Regulation expected on the declaration. Example: 1935/2004.')
     expiry_notice_days = fields.Integer('Expiry Notice Days',
         help='Days before expiry to request a new declaration. Example: 90.')
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.reference:
+            parts.append(self.reference)
+        if self.template:
+            parts.append(self.template.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('reference', *clause[1:]),
+            ('template.rec_name', *clause[1:]),
+            ]
 
 
 class ComplianceTemplatePackagingMigrationTest(
@@ -582,6 +646,19 @@ class ComplianceTemplatePackagingMigrationTest(
                 'supplier_compliance.msg_compliance_template_packaging_migration_test_duplicate',
                 template=self.template.rec_name,
                 migration_type=self.rec_name))
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.template:
+            parts.append(self.template.rec_name)
+        if self.migration_type:
+            field = type(self).migration_type
+            parts.append(field.translated().__get__(self, type(self)))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('template.rec_name', *clause[1:])]
 
 
 class Record(DeactivableMixin, ModelSQL, ModelView):
@@ -1736,6 +1813,19 @@ class Requirement(sequence_ordered(), ModelSQL, ModelView):
                             'status': 'pending',
                             }])
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.value:
+            parts.append(self.value)
+        if self.status:
+            field = type(self).status
+            parts.append(field.translated().__get__(self, type(self)))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('value', *clause[1:])]
+
 
 class RequirementVersion(sequence_ordered(), ModelSQL, ModelView):
     __name__ = 'supplier.compliance.requirement.version'
@@ -1884,6 +1974,19 @@ class RequirementVersion(sequence_ordered(), ModelSQL, ModelView):
                         })
             Requirement.write([requirement], values)
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.value:
+            parts.append(self.value)
+        if self.status:
+            field = type(self).status
+            parts.append(field.translated().__get__(self, type(self)))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('value', *clause[1:])]
+
 
 class Certificate(sequence_ordered(), ModelSQL, ModelView):
     __name__ = 'supplier.compliance.certificate'
@@ -2021,6 +2124,22 @@ class Certificate(sequence_ordered(), ModelSQL, ModelView):
                             'current': True,
                             }])
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.version:
+            parts.append(self.version)
+        if self.certificate_number:
+            parts.append(self.certificate_number)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('version', *clause[1:]),
+            ('certificate_number', *clause[1:]),
+            ]
+
 
 class CertificateVersion(sequence_ordered(), ModelSQL, ModelView):
     __name__ = 'supplier.compliance.certificate.version'
@@ -2157,3 +2276,19 @@ class CertificateVersion(sequence_ordered(), ModelSQL, ModelView):
                         'scope_text': current.scope_text,
                         })
             Certificate.write([certificate], values)
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.version:
+            parts.append(self.version)
+        if self.certificate_number:
+            parts.append(self.certificate_number)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('version', *clause[1:]),
+            ('certificate_number', *clause[1:]),
+            ]
