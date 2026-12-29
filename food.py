@@ -187,6 +187,15 @@ class FoodHealthRegistration(sequence_ordered(), ModelSQL, ModelView):
                             'state': 'draft',
                             }])
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.start_date is not None:
+            parts.append(str(self.start_date))
+        if self.state:
+            field = type(self).state
+            parts.append(field.translated().__get__(self, type(self)))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
 
 class FoodHealthRegistrationVersion(sequence_ordered(), ModelSQL, ModelView):
     __name__ = 'supplier.compliance.food.health_registration.version'
@@ -342,6 +351,15 @@ class FoodHealthRegistrationVersion(sequence_ordered(), ModelSQL, ModelView):
                         })
             Registration.write([registration], values)
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.start_date is not None:
+            parts.append(str(self.start_date))
+        if self.state:
+            field = type(self).state
+            parts.append(field.translated().__get__(self, type(self)))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
 
 class FoodAllergen(sequence_ordered(), ModelSQL, ModelView):
     __name__ = 'supplier.compliance.food.allergen'
@@ -374,6 +392,19 @@ class FoodAllergen(sequence_ordered(), ModelSQL, ModelView):
     @staticmethod
     def default_status():
         return 'unknown'
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.status:
+            field = type(self).status
+            parts.append(field.translated().__get__(self, type(self)))
+        if self.source:
+            parts.append(self.source)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('source', *clause[1:])]
 
 
 class FoodOrigin(sequence_ordered(), ModelSQL, ModelView):
@@ -503,6 +534,14 @@ class FoodOrigin(sequence_ordered(), ModelSQL, ModelView):
                             'origin': origin.id,
                             'current': True,
                             }])
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.start_date is not None:
+            parts.append(str(self.start_date))
+        if self.end_date is not None:
+            parts.append(str(self.end_date))
+        return ' — '.join(parts) or super().get_rec_name(name)
 
 
 class FoodOriginVersion(sequence_ordered(), ModelSQL, ModelView):
@@ -636,6 +675,14 @@ class FoodOriginVersion(sequence_ordered(), ModelSQL, ModelView):
                         'notes': current.notes,
                         })
             Origin.write([origin], values)
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.start_date is not None:
+            parts.append(str(self.start_date))
+        if self.end_date is not None:
+            parts.append(str(self.end_date))
+        return ' — '.join(parts) or super().get_rec_name(name)
 
 
 class FoodAnalysis(sequence_ordered(), ModelSQL, ModelView):
@@ -791,6 +838,22 @@ class FoodAnalysis(sequence_ordered(), ModelSQL, ModelView):
                             'current': True,
                             }])
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.analysis_type:
+            parts.append(self.analysis_type)
+        if self.laboratory:
+            parts.append(self.laboratory)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('analysis_type', *clause[1:]),
+            ('laboratory', *clause[1:]),
+            ]
+
 
 class FoodAnalysisVersion(sequence_ordered(), ModelSQL, ModelView):
     __name__ = 'supplier.compliance.food.analysis.version'
@@ -937,3 +1000,19 @@ class FoodAnalysisVersion(sequence_ordered(), ModelSQL, ModelView):
                         'notes': current.notes,
                         })
             Analysis.write([analysis], values)
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.laboratory:
+            parts.append(self.laboratory)
+        if self.report_number:
+            parts.append(self.report_number)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('laboratory', *clause[1:]),
+            ('report_number', *clause[1:]),
+            ]
