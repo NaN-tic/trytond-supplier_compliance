@@ -1625,3 +1625,2462 @@ msgstr "Plantilla d'homologació"
 msgctxt "help:supplier.compliance.record,compliance_template:"
 msgid "Optional manual template, taking priority over product category matching. Leave empty for automatic selection. Applying a template adds missing controls and preserves existing data."
 msgstr "Plantilla manual opcional que té prioritat sobre la categoria del producte. Deixeu-la buida per a la selecció automàtica. Aplicar una plantilla afegeix els controls que falten i conserva les dades existents."
+
+msgctxt "field:supplier.compliance.certificate,request_update:"
+msgid "Request Update"
+msgstr "Demana una actualització"
+
+msgctxt "field:supplier.compliance.certificate,version:"
+msgid "Version"
+msgstr "Versió"
+
+msgctxt "field:supplier.compliance.certificate.version,attachments:"
+msgid "Attachments"
+msgstr "Adjunts"
+
+msgctxt "field:supplier.compliance.certificate.version,certificate:"
+msgid "Certificate"
+msgstr "Certificat"
+
+msgctxt "field:supplier.compliance.certificate.version,certificate_number:"
+msgid "Certificate Number"
+msgstr "Número de certificat"
+
+msgctxt "field:supplier.compliance.certificate.version,expired:"
+msgid "Expired"
+msgstr "Caducat"
+
+msgctxt "field:supplier.compliance.certificate.version,expiry_date:"
+msgid "Expiry Date"
+msgstr "Data de caducitat"
+
+msgctxt "field:supplier.compliance.certificate.version,issue_date:"
+msgid "Issue Date"
+msgstr "Data d'emissió"
+
+msgctxt "field:supplier.compliance.certificate.version,issuer:"
+msgid "Issuer"
+msgstr "Emissor"
+
+msgctxt "field:supplier.compliance.certificate.version,notes:"
+msgid "Notes"
+msgstr "Notes"
+
+msgctxt "field:supplier.compliance.certificate.version,request_update:"
+msgid "Request Update"
+msgstr "Demana una actualització"
+
+msgctxt "field:supplier.compliance.certificate.version,scope_text:"
+msgid "Scope"
+msgstr "Abast"
+
+msgctxt "field:supplier.compliance.certificate.version,version:"
+msgid "Version"
+msgstr "Versió"
+
+msgctxt "field:supplier.compliance.food.analysis.version,analysis:"
+msgid "Analysis"
+msgstr "Anàlisi"
+
+msgctxt "field:supplier.compliance.food.analysis.version,attachments:"
+msgid "Attachments"
+msgstr "Adjunts"
+
+msgctxt "field:supplier.compliance.food.analysis.version,conform:"
+msgid "Conform"
+msgstr "Conforme"
+
+msgctxt "field:supplier.compliance.food.analysis.version,due:"
+msgid "Due"
+msgstr "Vençut"
+
+msgctxt "field:supplier.compliance.food.analysis.version,laboratory:"
+msgid "Laboratory"
+msgstr "Laboratori"
+
+msgctxt "field:supplier.compliance.food.analysis.version,next_analysis_date:"
+msgid "Next Analysis Date"
+msgstr "Pròxima data d'anàlisi"
+
+msgctxt "field:supplier.compliance.food.analysis.version,notes:"
+msgid "Notes"
+msgstr "Notes"
+
+msgctxt "field:supplier.compliance.food.analysis.version,report_date:"
+msgid "Report Date"
+msgstr "Data de l'informe"
+
+msgctxt "field:supplier.compliance.food.analysis.version,report_number:"
+msgid "Report Number"
+msgstr "Número de l'informe"
+
+msgctxt "field:supplier.compliance.food.analysis.version,result:"
+msgid "Result"
+msgstr "Resultat"
+
+msgctxt "field:supplier.compliance.food.analysis.version,sample_date:"
+msgid "Sample Date"
+msgstr "Data de presa de la mostra"
+
+msgctxt "field:supplier.compliance.food.health_registration.version,activity:"
+msgid "Activity"
+msgstr "Activitat"
+
+msgctxt ""
+"field:supplier.compliance.food.health_registration.version,attachments:"
+msgid "Attachments"
+msgstr "Adjunts"
+
+msgctxt "field:supplier.compliance.food.health_registration.version,country:"
+msgid "Country"
+msgstr "País"
+
+msgctxt "field:supplier.compliance.food.health_registration.version,expired:"
+msgid "Expired"
+msgstr "Caducat"
+
+msgctxt ""
+"field:supplier.compliance.food.health_registration.version,expiry_date:"
+msgid "Expiry Date"
+msgstr "Data de caducitat"
+
+msgctxt ""
+"field:supplier.compliance.food.health_registration.version,issuing_authority:"
+msgid "Issuing Authority"
+msgstr "Autoritat emissora"
+
+msgctxt "field:supplier.compliance.food.health_registration.version,notes:"
+msgid "Notes"
+msgstr "Notes"
+
+msgctxt ""
+"field:supplier.compliance.food.health_registration.version,registration:"
+msgid "Registration"
+msgstr "Registre"
+
+msgctxt ""
+"field:supplier.compliance.food.health_registration.version,start_date:"
+msgid "Start Date"
+msgstr "Data d'inici"
+
+msgctxt "field:supplier.compliance.food.health_registration.version,state:"
+msgid "State"
+msgstr "Estat"
+
+msgctxt "field:supplier.compliance.food.origin.version,country:"
+msgid "Country"
+msgstr "País"
+
+msgctxt "field:supplier.compliance.food.origin.version,country_ref:"
+msgid "Country"
+msgstr "País"
+
+msgctxt "field:supplier.compliance.food.origin.version,document_confirmed:"
+msgid "Document Confirmed"
+msgstr "Confirmat documentalment"
+
+msgctxt "field:supplier.compliance.food.origin.version,end_date:"
+msgid "End Date"
+msgstr "Data de fi"
+
+msgctxt "field:supplier.compliance.food.origin.version,notes:"
+msgid "Notes"
+msgstr "Notes"
+
+msgctxt "field:supplier.compliance.food.origin.version,origin:"
+msgid "Origin"
+msgstr "Origen"
+
+msgctxt "field:supplier.compliance.food.origin.version,percentage:"
+msgid "Percentage"
+msgstr "Percentatge"
+
+msgctxt "field:supplier.compliance.food.origin.version,start_date:"
+msgid "Start Date"
+msgstr "Data d'inici"
+
+msgctxt "field:supplier.compliance.packaging.compliance.version,attachments:"
+msgid "Attachments"
+msgstr "Adjunts"
+
+msgctxt ""
+"field:supplier.compliance.packaging.compliance.version,authorized_foods:"
+msgid "Authorized Foods"
+msgstr "Aliments autoritzats"
+
+msgctxt "field:supplier.compliance.packaging.compliance.version,compliance:"
+msgid "Compliance"
+msgstr "Homologació"
+
+msgctxt ""
+"field:supplier.compliance.packaging.compliance.version,covered_materials:"
+msgid "Covered Materials"
+msgstr "Materials coberts"
+
+msgctxt ""
+"field:supplier.compliance.packaging.compliance.version,declared_regulation:"
+msgid "Declared Regulation"
+msgstr "Normativa declarada"
+
+msgctxt "field:supplier.compliance.packaging.compliance.version,expired:"
+msgid "Expired"
+msgstr "Caducat"
+
+msgctxt "field:supplier.compliance.packaging.compliance.version,expiry_date:"
+msgid "Expiry Date"
+msgstr "Data de caducitat"
+
+msgctxt "field:supplier.compliance.packaging.compliance.version,issue_date:"
+msgid "Issue Date"
+msgstr "Data d'emissió"
+
+msgctxt "field:supplier.compliance.packaging.compliance.version,notes:"
+msgid "Notes"
+msgstr "Notes"
+
+msgctxt "field:supplier.compliance.packaging.compliance.version,restrictions:"
+msgid "Restrictions"
+msgstr "Restriccions"
+
+msgctxt "field:supplier.compliance.packaging.compliance.version,review_date:"
+msgid "Review Date"
+msgstr "Data de revisió"
+
+msgctxt "field:supplier.compliance.packaging.compliance.version,status:"
+msgid "Status"
+msgstr "Estat"
+
+msgctxt "field:supplier.compliance.packaging.migration_test,due:"
+msgid "Due"
+msgstr "Vençut"
+
+msgctxt ""
+"field:supplier.compliance.packaging.migration_test.version,attachments:"
+msgid "Attachments"
+msgstr "Adjunts"
+
+msgctxt "field:supplier.compliance.packaging.migration_test.version,conform:"
+msgid "Conform"
+msgstr "Conforme"
+
+msgctxt "field:supplier.compliance.packaging.migration_test.version,due:"
+msgid "Due"
+msgstr "Vençut"
+
+msgctxt "field:supplier.compliance.packaging.migration_test.version,duration:"
+msgid "Duration"
+msgstr "Durada"
+
+msgctxt ""
+"field:supplier.compliance.packaging.migration_test.version,food_simulant:"
+msgid "Food Simulant"
+msgstr "Simulant alimentari"
+
+msgctxt ""
+"field:supplier.compliance.packaging.migration_test.version,laboratory:"
+msgid "Laboratory"
+msgstr "Laboratori"
+
+msgctxt ""
+"field:supplier.compliance.packaging.migration_test.version,limit_value:"
+msgid "Limit Value"
+msgstr "Valor límit"
+
+msgctxt ""
+"field:supplier.compliance.packaging.migration_test.version,migration_test:"
+msgid "Migration Test"
+msgstr "Assaig de migració"
+
+msgctxt ""
+"field:supplier.compliance.packaging.migration_test.version,migration_type:"
+msgid "Migration Type"
+msgstr "Tipus de migració"
+
+msgctxt ""
+"field:supplier.compliance.packaging.migration_test.version,next_review_date:"
+msgid "Next Review Date"
+msgstr "Pròxima data de revisió"
+
+msgctxt "field:supplier.compliance.packaging.migration_test.version,notes:"
+msgid "Notes"
+msgstr "Notes"
+
+msgctxt ""
+"field:supplier.compliance.packaging.migration_test.version,report_number:"
+msgid "Report Number"
+msgstr "Número de l'informe"
+
+msgctxt "field:supplier.compliance.packaging.migration_test.version,result:"
+msgid "Result"
+msgstr "Resultat"
+
+msgctxt ""
+"field:supplier.compliance.packaging.migration_test.version,temperature:"
+msgid "Temperature"
+msgstr "Temperatura"
+
+msgctxt ""
+"field:supplier.compliance.packaging.migration_test.version,test_date:"
+msgid "Test Date"
+msgstr "Data de l'assaig"
+
+msgctxt "field:supplier.compliance.record,expired_documents:"
+msgid "Expired Documents"
+msgstr "Documents caducats"
+
+msgctxt "field:supplier.compliance.record,request_update:"
+msgid "Request Update"
+msgstr "Demana una actualització"
+
+msgctxt "field:supplier.compliance.record.state.history,summary:"
+msgid "Summary"
+msgstr "Resum"
+
+msgctxt "field:supplier.compliance.requirement,request_update:"
+msgid "Request Update"
+msgstr "Demana una actualització"
+
+msgctxt "field:supplier.compliance.requirement,version:"
+msgid "Version"
+msgstr "Versió"
+
+msgctxt "field:supplier.compliance.requirement.type,expiry_notice_days:"
+msgid "Expiry Notice Days"
+msgstr "Dies d'avís de caducitat"
+
+msgctxt "field:supplier.compliance.requirement.version,attachments:"
+msgid "Attachments"
+msgstr "Adjunts"
+
+msgctxt "field:supplier.compliance.requirement.version,document_date:"
+msgid "Document Date"
+msgstr "Data del document"
+
+msgctxt "field:supplier.compliance.requirement.version,expired:"
+msgid "Expired"
+msgstr "Caducat"
+
+msgctxt "field:supplier.compliance.requirement.version,expiry_date:"
+msgid "Expiry Date"
+msgstr "Data de caducitat"
+
+msgctxt "field:supplier.compliance.requirement.version,notes:"
+msgid "Notes"
+msgstr "Notes"
+
+msgctxt "field:supplier.compliance.requirement.version,request_update:"
+msgid "Request Update"
+msgstr "Demana una actualització"
+
+msgctxt "field:supplier.compliance.requirement.version,requirement:"
+msgid "Requirement"
+msgstr "Requisit"
+
+msgctxt "field:supplier.compliance.requirement.version,status:"
+msgid "Status"
+msgstr "Estat"
+
+msgctxt "field:supplier.compliance.requirement.version,value:"
+msgid "Value"
+msgstr "Valor"
+
+msgctxt "field:supplier.compliance.requirement.version,version:"
+msgid "Version"
+msgstr "Versió"
+
+msgctxt "field:supplier.compliance.scheme,expiry_notice_days:"
+msgid "Expiry Notice Days"
+msgstr "Dies d'avís de caducitat"
+
+msgctxt "help:party.contact_mechanism,supplier_compliance_alert:"
+msgid ""
+"Use this contact for compliance alerts. Example: the quality email that "
+"receives document expiry notices."
+msgstr ""
+"Utilitza aquest contacte per als avisos d'homologació. Exemple: l'adreça de "
+"correu de qualitat que rep els avisos de caducitat dels documents."
+
+msgctxt "help:party.contact_mechanism,supplier_compliance_crisis:"
+msgid ""
+"Use this contact for crisis communication. Example: the 24/7 food safety "
+"contact of the supplier."
+msgstr ""
+"Utilitza aquest contacte per a les comunicacions en cas de crisi. Exemple: "
+"el contacte de seguretat alimentària del proveïdor disponible les 24 hores, "
+"cada dia de la setmana."
+
+msgctxt "help:party.party,compliance_records:"
+msgid ""
+"Compliance records linked to this supplier. Example: one record for each "
+"approved raw material."
+msgstr ""
+"Registres d'homologació vinculats a aquest proveïdor. Exemple: un registre "
+"per cada matèria primera aprovada."
+
+msgctxt "help:product.template,compliance_records:"
+msgid ""
+"Compliance records linked to this product. Example: the approved supplier "
+"files for a flour mix."
+msgstr ""
+"Registres d'homologació vinculats a aquest producte. Exemple: els expedients"
+" dels proveïdors aprovats per a una barreja de farina."
+
+msgctxt "help:purchase.product_supplier,compliance_records:"
+msgid ""
+"Compliance records linked to this supplier product. Example: the "
+"homologation file for supplier code 946."
+msgstr ""
+"Registres d'homologació vinculats a aquest producte del proveïdor. Exemple: "
+"l'expedient d'homologació del codi de proveïdor 946."
+
+msgctxt "help:supplier.compliance.certificate,certificate_number:"
+msgid "Current certificate number. Example: IFS-2026-001."
+msgstr "Número de certificat actual. Exemple: IFS-2026-001."
+
+msgctxt "help:supplier.compliance.certificate,current_version:"
+msgid "Current certificate version used in the header fields."
+msgstr ""
+"Versió vigent del certificat que s'utilitza als camps de la capçalera."
+
+msgctxt "help:supplier.compliance.certificate,expired:"
+msgid "Checked when the current certificate has expired."
+msgstr "Indica si el certificat actual ha caducat."
+
+msgctxt "help:supplier.compliance.certificate,expiry_date:"
+msgid "Expiry date of the current certificate."
+msgstr "Data de caducitat del certificat actual."
+
+msgctxt "help:supplier.compliance.certificate,issue_date:"
+msgid "Issue date of the current certificate."
+msgstr "Data d'emissió del certificat actual."
+
+msgctxt "help:supplier.compliance.certificate,issuer:"
+msgid "Certification body. Example: SGS."
+msgstr "Organisme de certificació. Exemple: SGS."
+
+msgctxt "help:supplier.compliance.certificate,record:"
+msgid "Compliance record that owns this certificate."
+msgstr "Registre d'homologació al qual pertany aquest certificat."
+
+msgctxt "help:supplier.compliance.certificate,request_update:"
+msgid "Checked when the certificate is close to expiry."
+msgstr "Indica si el certificat està a punt de caducar."
+
+msgctxt "help:supplier.compliance.certificate,scheme:"
+msgid "Certificate scheme. Example: IFS or FSC."
+msgstr "Esquema de certificació. Exemple: IFS o FSC."
+
+msgctxt "help:supplier.compliance.certificate,scope_text:"
+msgid ""
+"Declared scope of the certificate. Example: production of bread improvers."
+msgstr ""
+"Abast declarat del certificat. Exemple: producció de milloradors de pa."
+
+msgctxt "help:supplier.compliance.certificate,version:"
+msgid "Current certificate revision. Example: 2026 issue."
+msgstr "Revisió actual del certificat. Exemple: edició de 2026."
+
+msgctxt "help:supplier.compliance.certificate,versions:"
+msgid "History of versions of this certificate."
+msgstr "Historial de versions d'aquest certificat."
+
+msgctxt "help:supplier.compliance.certificate.version,attachments:"
+msgid "Files attached to this certificate version."
+msgstr "Fitxers adjunts a aquesta versió del certificat."
+
+msgctxt "help:supplier.compliance.certificate.version,certificate:"
+msgid "Parent certificate of this version line."
+msgstr "Certificat al qual pertany aquesta versió."
+
+msgctxt "help:supplier.compliance.certificate.version,certificate_number:"
+msgid "Certificate number of this version."
+msgstr "Número de certificat d'aquesta versió."
+
+msgctxt "help:supplier.compliance.certificate.version,current:"
+msgid "Enable this on the active certificate version."
+msgstr "Marca aquesta opció a la versió activa del certificat."
+
+msgctxt "help:supplier.compliance.certificate.version,expired:"
+msgid "Checked when this certificate version has expired."
+msgstr "Indica si aquesta versió del certificat ha caducat."
+
+msgctxt "help:supplier.compliance.certificate.version,expiry_date:"
+msgid "Expiry date of this certificate version."
+msgstr "Data de caducitat d'aquesta versió del certificat."
+
+msgctxt "help:supplier.compliance.certificate.version,issue_date:"
+msgid "Issue date of this certificate version."
+msgstr "Data d'emissió d'aquesta versió del certificat."
+
+msgctxt "help:supplier.compliance.certificate.version,issuer:"
+msgid "Issuer of this version. Example: Bureau Veritas."
+msgstr "Emissor d'aquesta versió. Exemple: Bureau Veritas."
+
+msgctxt "help:supplier.compliance.certificate.version,notes:"
+msgid ""
+"Comments about this version. Example: superseded by customer audit request."
+msgstr ""
+"Comentaris sobre aquesta versió. Exemple: substituïda a petició de "
+"l'auditoria del client."
+
+msgctxt "help:supplier.compliance.certificate.version,request_update:"
+msgid "Checked when this version is close to expiry."
+msgstr "Indica si aquesta versió està a punt de caducar."
+
+msgctxt "help:supplier.compliance.certificate.version,scope_text:"
+msgid "Scope declared in this version."
+msgstr "Abast declarat en aquesta versió."
+
+msgctxt "help:supplier.compliance.certificate.version,version:"
+msgid "Version label of this certificate line. Example: Rev. B."
+msgstr "Etiqueta de versió d'aquesta línia de certificat. Exemple: Rev. B."
+
+msgctxt "help:supplier.compliance.food.allergen,allergen:"
+msgid "Alérgeno declarado por el proveedor. Ejemplo: \"Gluten\"."
+msgstr "Al·lèrgen declarat pel proveïdor. Exemple: \"Gluten\"."
+
+msgctxt "help:supplier.compliance.food.allergen,declaration_date:"
+msgid "Fecha de la declaración del alérgeno. Ejemplo: 2026-07-15."
+msgstr "Data de la declaració de l'al·lèrgen. Exemple: 2026-07-15."
+
+msgctxt "help:supplier.compliance.food.allergen,notes:"
+msgid ""
+"Detalles adicionales o texto original del proveedor. Ejemplo: \"GL T: SO, SE"
+" y L\"."
+msgstr ""
+"Detalls addicionals o text original del proveïdor. Exemple: \"GL T: SO, SE i"
+" L\"."
+
+msgctxt "help:supplier.compliance.food.allergen,record:"
+msgid ""
+"Registro de homologación al que pertenece esta declaración de alérgeno."
+msgstr ""
+"Registre d'homologació al qual pertany aquesta declaració d'al·lergen."
+
+msgctxt "help:supplier.compliance.food.allergen,source:"
+msgid "Origen de la información declarada. Ejemplo: \"Ficha técnica rev. 3\"."
+msgstr "Origen de la informació declarada. Exemple: «Fitxa tècnica, rev. 3»."
+
+msgctxt "help:supplier.compliance.food.allergen,status:"
+msgid ""
+"Resultado de la declaración del proveedor. Ejemplo: \"May Contain\" para "
+"trazas."
+msgstr ""
+"Resultat de la declaració del proveïdor. Exemple: «Pot contenir» en cas de "
+"traces."
+
+msgctxt "help:supplier.compliance.food.allergen.type,code:"
+msgid "Código corto interno para identificar el alérgeno. Ejemplo: \"GL\"."
+msgstr "Codi curt intern per identificar l'al·lèrgen. Exemple: \"GL\"."
+
+msgctxt "help:supplier.compliance.food.allergen.type,description:"
+msgid ""
+"Descripción opcional del alérgeno o de su criterio de uso. Ejemplo: "
+"\"Incluye trigo, cebada y centeno\"."
+msgstr ""
+"Descripció opcional de l'al·lèrgen o del seu criteri d'ús. Exemple: \"Inclou"
+" blat, ordi i sègol\"."
+
+msgctxt "help:supplier.compliance.food.allergen.type,name:"
+msgid ""
+"Nombre del alérgeno para clasificar declaraciones del proveedor. Ejemplo: "
+"\"Gluten\"."
+msgstr ""
+"Nom de l'al·lèrgen per a classificar declaracions del proveïdor. Exemple: "
+"\"Gluten\"."
+
+msgctxt "help:supplier.compliance.food.analysis,analysis_type:"
+msgid "Tipo de análisis realizado o exigido. Ejemplo: \"Contaminants\"."
+msgstr "Tipus d'anàlisi feta o exigida. Exemple: «Contaminants»."
+
+msgctxt "help:supplier.compliance.food.analysis,conform:"
+msgid "Marca si el resultado cumple el criterio definido."
+msgstr "Marca si el resultat compleix el criteri definit."
+
+msgctxt "help:supplier.compliance.food.analysis,current_version:"
+msgid "Versión vigente del análisis."
+msgstr "Versió vigent de l'anàlisi."
+
+msgctxt "help:supplier.compliance.food.analysis,due:"
+msgid "Indica si la fecha prevista de análisis ya ha vencido."
+msgstr "Indica si ja ha vençut la data prevista de l'anàlisi."
+
+msgctxt "help:supplier.compliance.food.analysis,laboratory:"
+msgid "Laboratorio que emite el informe. Ejemplo: \"Eurofins\"."
+msgstr "Laboratori que emet l'informe. Exemple: \"Eurofins\"."
+
+msgctxt "help:supplier.compliance.food.analysis,next_analysis_date:"
+msgid ""
+"Fecha prevista para solicitar una nueva analítica. Ejemplo: 2027-07-15."
+msgstr "Data prevista per a demanar una nova analítica. Exemple: 2027-07-15."
+
+msgctxt "help:supplier.compliance.food.analysis,notes:"
+msgid ""
+"Observaciones de control o peticiones futuras. Ejemplo: \"Pedir analítica "
+"2027 en junio\"."
+msgstr ""
+"Observacions de control o peticions futures. Exemple: «Demana l'analítica de"
+" 2027 al juny»."
+
+msgctxt "help:supplier.compliance.food.analysis,record:"
+msgid "Registro de homologación al que pertenece esta analítica."
+msgstr "Registre d'homologació al qual pertany aquesta analítica."
+
+msgctxt "help:supplier.compliance.food.analysis,report_date:"
+msgid "Fecha del informe emitido por el laboratorio. Ejemplo: 2026-07-15."
+msgstr "Data de l'informe emès pel laboratori. Exemple: 2026-07-15."
+
+msgctxt "help:supplier.compliance.food.analysis,report_number:"
+msgid "Número del informe analítico. Ejemplo: \"LAB-2026-00125\"."
+msgstr "Número de l'informe analític. Exemple: \"LAB-2026-00125\"."
+
+msgctxt "help:supplier.compliance.food.analysis,request_update:"
+msgid ""
+"Se activa cuando la próxima analítica entra en el plazo de aviso "
+"configurado."
+msgstr ""
+"S'activa quan la propera analítica entra en el termini d'avís configurat."
+
+msgctxt "help:supplier.compliance.food.analysis,result:"
+msgid ""
+"Resumen del resultado o valor principal. Ejemplo: \"Conforme\" o \"< 0.01 "
+"mg/kg\"."
+msgstr ""
+"Resum del resultat o valor principal. Exemple: \"Conforme\" o \"< 0.01 "
+"mg/kg\"."
+
+msgctxt "help:supplier.compliance.food.analysis,review_notice_days:"
+msgid ""
+"Días de antelación para avisar que debe pedirse una nueva analítica. "
+"Ejemplo: 30."
+msgstr ""
+"Dies d'antelació per avisar que cal demanar una nova analítica. Exemple: 30."
+
+msgctxt "help:supplier.compliance.food.analysis,sample_date:"
+msgid "Fecha de toma de muestra. Ejemplo: 2026-07-10."
+msgstr "Data de presa de mostra. Exemple: 2026-07-10."
+
+msgctxt "help:supplier.compliance.food.analysis,versions:"
+msgid "Histórico de informes y renovaciones de esta analítica."
+msgstr "Historial d'informes i renovacions d'aquesta analítica."
+
+msgctxt "help:supplier.compliance.food.analysis.version,analysis:"
+msgid "Analítica principal a la que pertenece esta versión."
+msgstr "Analítica principal a la qual pertany aquesta versió."
+
+msgctxt "help:supplier.compliance.food.analysis.version,attachments:"
+msgid ""
+"Adjuntos de esta versión, como PDF del laboratorio o hojas de resultado."
+msgstr ""
+"Adjunts d'aquesta versió, com ara informes del laboratori en PDF o fulls de "
+"resultats."
+
+msgctxt "help:supplier.compliance.food.analysis.version,conform:"
+msgid "Marca si esta versión cumple el criterio esperado."
+msgstr "Marca si aquesta versió compleix el criteri esperat."
+
+msgctxt "help:supplier.compliance.food.analysis.version,current:"
+msgid "Marca esta versión como la vigente para este tipo de análisis."
+msgstr "Marca aquesta versió com la vigent per a aquest tipus d'anàlisi."
+
+msgctxt "help:supplier.compliance.food.analysis.version,due:"
+msgid "Indica si esta versión ya está fuera de plazo de revisión."
+msgstr "Indica si ja ha vençut el termini de revisió d'aquesta versió."
+
+msgctxt "help:supplier.compliance.food.analysis.version,laboratory:"
+msgid "Laboratorio de esta versión del informe. Ejemplo: \"SGS\"."
+msgstr "Laboratori d'aquesta versió de l'informe. Exemple: «SGS»."
+
+msgctxt "help:supplier.compliance.food.analysis.version,next_analysis_date:"
+msgid "Próxima fecha prevista de revisión o repetición del análisis."
+msgstr "Propera data prevista de revisió o repetició de l'anàlisi."
+
+msgctxt "help:supplier.compliance.food.analysis.version,notes:"
+msgid "Notas de esta versión del informe."
+msgstr "Notes d'aquesta versió de l'informe."
+
+msgctxt "help:supplier.compliance.food.analysis.version,report_date:"
+msgid "Fecha del informe de esta versión."
+msgstr "Data de l'informe d'aquesta versió."
+
+msgctxt "help:supplier.compliance.food.analysis.version,report_number:"
+msgid "Número del informe en esta versión. Ejemplo: \"SGS-24-9988\"."
+msgstr "Número de l'informe en aquesta versió. Exemple: \"SGS-24-9988\"."
+
+msgctxt "help:supplier.compliance.food.analysis.version,request_update:"
+msgid ""
+"Indica si esta versión entra en el plazo de aviso para pedir un nuevo "
+"análisis."
+msgstr ""
+"Indica si aquesta versió entra en el termini d'avís per demanar una nova "
+"anàlisi."
+
+msgctxt "help:supplier.compliance.food.analysis.version,result:"
+msgid "Resultado declarado en esta versión. Ejemplo: \"Conforme\"."
+msgstr "Resultat declarat en aquesta versió. Exemple: \"Conforme\"."
+
+msgctxt "help:supplier.compliance.food.analysis.version,sample_date:"
+msgid "Fecha de toma de muestra de esta versión."
+msgstr "Data de presa de mostra d'aquesta versió."
+
+msgctxt "help:supplier.compliance.food.health_registration,activity:"
+msgid ""
+"Actividad autorizada por el registro. Ejemplo: \"Fabricación de ingredientes"
+" alimentarios\"."
+msgstr ""
+"Activitat autoritzada pel registre. Exemple: \"Fabricació d'ingredients "
+"alimentaris\"."
+
+msgctxt "help:supplier.compliance.food.health_registration,country:"
+msgid "País del registro sanitario vigente. Ejemplo: \"España\"."
+msgstr "País del registre sanitari vigent. Exemple: «Espanya»."
+
+msgctxt "help:supplier.compliance.food.health_registration,current_version:"
+msgid "Versión actualmente vigente del registro sanitario."
+msgstr "Versió actualment vigent del registre sanitari."
+
+msgctxt "help:supplier.compliance.food.health_registration,expired:"
+msgid "Indica si la fecha de caducidad ya ha pasado."
+msgstr "Indica si ja ha passat la data de caducitat."
+
+msgctxt "help:supplier.compliance.food.health_registration,expiry_date:"
+msgid "Fecha en la que caduca el registro actual. Ejemplo: 2027-01-01."
+msgstr "Data en què caduca el registre actual. Exemple: 2027-01-01."
+
+msgctxt ""
+"help:supplier.compliance.food.health_registration,expiry_notice_days:"
+msgid ""
+"Días de antelación para marcar que debe pedirse renovación antes de la "
+"caducidad. Ejemplo: 30."
+msgstr ""
+"Dies d'antelació per avisar que cal demanar la renovació abans que caduqui "
+"el registre. Exemple: 30."
+
+msgctxt "help:supplier.compliance.food.health_registration,issuing_authority:"
+msgid ""
+"Organismo que emite o valida el registro. Ejemplo: \"Generalitat de "
+"Catalunya\"."
+msgstr ""
+"Organisme que emet o valida el registre. Exemple: \"Generalitat de "
+"Catalunya\"."
+
+msgctxt "help:supplier.compliance.food.health_registration,record:"
+msgid ""
+"Registro de homologación al que pertenece este registro sanitario. Ejemplo: "
+"APLIENA / Raw Material."
+msgstr ""
+"Registre d'homologació al qual pertany aquest registre sanitari. Exemple: "
+"APLIENA / Matèria primera."
+
+msgctxt ""
+"help:supplier.compliance.food.health_registration,registration_number:"
+msgid ""
+"Número del registro sanitario o autorización oficial. Ejemplo: "
+"\"31.002872/B\"."
+msgstr ""
+"Número del registre sanitari o autorització oficial. Exemple: "
+"\"31.002872/B\"."
+
+msgctxt "help:supplier.compliance.food.health_registration,request_update:"
+msgid ""
+"Se activa cuando el registro entra en el plazo de aviso para solicitar una "
+"renovación. Ejemplo: registro que caduca en 15 días."
+msgstr ""
+"S'activa quan el registre entra en el termini d'avís per a sol·licitar una "
+"renovació. Exemple: registre que caduca en 15 dies."
+
+msgctxt "help:supplier.compliance.food.health_registration,start_date:"
+msgid "Fecha de inicio de vigencia del registro. Ejemplo: 2026-01-01."
+msgstr "Data d'inici de vigència del registre. Exemple: 2026-01-01."
+
+msgctxt "help:supplier.compliance.food.health_registration,state:"
+msgid ""
+"Situación actual del registro sanitario. Ejemplo: \"Valid\" cuando el "
+"documento vigente está en regla."
+msgstr ""
+"Estat actual del registre sanitari. Exemple: «Vàlid» quan el document vigent"
+" està en regla."
+
+msgctxt "help:supplier.compliance.food.health_registration,versions:"
+msgid ""
+"Histórico de versiones del registro sanitario para conservar renovaciones, "
+"caducidades y adjuntos."
+msgstr ""
+"Historial de versions del registre sanitari per a conservar renovacions, "
+"caducitats i adjunts."
+
+msgctxt "help:supplier.compliance.food.health_registration.version,activity:"
+msgid "Actividad cubierta en esta versión. Ejemplo: \"Envasado de alimentos\"."
+msgstr "Activitat coberta en aquesta versió. Exemple: \"Envasat d'aliments\"."
+
+msgctxt ""
+"help:supplier.compliance.food.health_registration.version,attachments:"
+msgid ""
+"Adjuntos que justifican esta versión, como PDF del registro o correo de "
+"renovación."
+msgstr ""
+"Adjunts que justifiquen aquesta versió, com PDF del registre o correu de "
+"renovació."
+
+msgctxt "help:supplier.compliance.food.health_registration.version,country:"
+msgid "País informado en esta versión del registro. Ejemplo: \"España\"."
+msgstr "País indicat en aquesta versió del registre. Exemple: «Espanya»."
+
+msgctxt "help:supplier.compliance.food.health_registration.version,current:"
+msgid ""
+"Marca esta versión como la actualmente vigente. Solo debería haber una "
+"versión actual por registro."
+msgstr ""
+"Marca aquesta versió com la vigent actualment. Només hi hauria d'haver una "
+"versió actual per registre."
+
+msgctxt "help:supplier.compliance.food.health_registration.version,expired:"
+msgid "Indica si esta versión ya ha caducado."
+msgstr "Indica si aquesta versió ja ha caducat."
+
+msgctxt ""
+"help:supplier.compliance.food.health_registration.version,expiry_date:"
+msgid "Fecha de caducidad de esta versión. Ejemplo: 2027-01-01."
+msgstr "Data de caducitat d'aquesta versió. Exemple: 2027-01-01."
+
+msgctxt ""
+"help:supplier.compliance.food.health_registration.version,issuing_authority:"
+msgid "Autoridad emisora en esta versión. Ejemplo: \"AESAN\"."
+msgstr "Autoritat emissora en aquesta versió. Exemple: \"AESAN\"."
+
+msgctxt "help:supplier.compliance.food.health_registration.version,notes:"
+msgid ""
+"Observaciones de revisión o contexto de la versión. Ejemplo: \"Renovado tras"
+" auditoría 2026\"."
+msgstr ""
+"Observacions de revisió o context de la versió. Exemple: «Renovat després de"
+" l'auditoria de 2026»."
+
+msgctxt ""
+"help:supplier.compliance.food.health_registration.version,registration:"
+msgid "Registro sanitario principal al que pertenece esta versión."
+msgstr "Registre sanitari principal al qual pertany aquesta versió."
+
+msgctxt ""
+"help:supplier.compliance.food.health_registration.version,request_update:"
+msgid ""
+"Indica si esta versión entra en el plazo de revisión definido en el registro"
+" principal."
+msgstr ""
+"Indica si aquesta versió entra en el termini de revisió definit al registre "
+"principal."
+
+msgctxt ""
+"help:supplier.compliance.food.health_registration.version,start_date:"
+msgid "Fecha inicial de vigencia de esta versión. Ejemplo: 2026-01-01."
+msgstr "Data inicial de vigència d'aquesta versió. Exemple: 2026-01-01."
+
+msgctxt "help:supplier.compliance.food.health_registration.version,state:"
+msgid ""
+"Estado documental de esta versión. Ejemplo: \"Obsolete\" para una versión "
+"sustituida."
+msgstr ""
+"Estat documental d'aquesta versió. Exemple: «Obsolet» per a una versió "
+"substituïda."
+
+msgctxt "help:supplier.compliance.food.origin,country:"
+msgid "País de origen vigente. Ejemplo: \"España\"."
+msgstr "País d'origen vigent. Exemple: «Espanya»."
+
+msgctxt "help:supplier.compliance.food.origin,country_ref:"
+msgid "Valor almacenado del país de origen actual."
+msgstr "Valor emmagatzemat del país d'origen actual."
+
+msgctxt "help:supplier.compliance.food.origin,current_version:"
+msgid "Versión vigente del origen del ingrediente."
+msgstr "Versió vigent de l'origen de l'ingredient."
+
+msgctxt "help:supplier.compliance.food.origin,document_confirmed:"
+msgid ""
+"Marca si el origen está confirmado con documentación del proveedor. Ejemplo:"
+" certificado de origen adjunto."
+msgstr ""
+"Marca si l'origen està confirmat amb documentació del proveïdor. Exemple: "
+"certificat d'origen adjunt."
+
+msgctxt "help:supplier.compliance.food.origin,end_date:"
+msgid ""
+"Fecha fin de validez de este origen, si dejó de aplicar. Ejemplo: "
+"2026-06-30."
+msgstr ""
+"Data de fi de la validesa d'aquest origen, si ja no s'aplica. Exemple: "
+"2026-06-30."
+
+msgctxt "help:supplier.compliance.food.origin,ingredient:"
+msgid ""
+"Ingrediente o componente cuyo origen se controla. Ejemplo: \"Semilla de "
+"lino\"."
+msgstr ""
+"Ingredient o component del qual es controla l'origen. Exemple: «Llavor de "
+"lli»."
+
+msgctxt "help:supplier.compliance.food.origin,notes:"
+msgid ""
+"Observaciones del origen o texto recibido del proveedor. Ejemplo: \"RUSIA, "
+"INDIA y BULGARIA\"."
+msgstr ""
+"Observacions sobre l'origen o text rebut del proveïdor. Exemple: «RÚSSIA, "
+"ÍNDIA i BULGÀRIA»."
+
+msgctxt "help:supplier.compliance.food.origin,percentage:"
+msgid ""
+"Porcentaje aproximado del ingrediente procedente de este origen. Ejemplo: "
+"100.00."
+msgstr ""
+"Percentatge aproximat de l'ingredient procedent d'aquest origen. Exemple: "
+"100.00."
+
+msgctxt "help:supplier.compliance.food.origin,record:"
+msgid "Registro de homologación al que pertenece este origen."
+msgstr "Registre d'homologació al qual pertany aquest origen."
+
+msgctxt "help:supplier.compliance.food.origin,start_date:"
+msgid "Fecha desde la que aplica este origen. Ejemplo: 2026-01-01."
+msgstr "Data des de la qual s'aplica aquest origen. Exemple: 2026-01-01."
+
+msgctxt "help:supplier.compliance.food.origin,versions:"
+msgid "Histórico de países y condiciones de origen de este ingrediente."
+msgstr "Històric de països i condicions d'origen d'aquest ingredient."
+
+msgctxt "help:supplier.compliance.food.origin.version,country:"
+msgid "País declarado en esta versión del origen."
+msgstr "País declarat en aquesta versió d'origen."
+
+msgctxt "help:supplier.compliance.food.origin.version,country_ref:"
+msgid "Valor almacenado del país para esta versión."
+msgstr "Valor emmagatzemat del país per a aquesta versió."
+
+msgctxt "help:supplier.compliance.food.origin.version,current:"
+msgid "Marca esta versión como la versión vigente del origen."
+msgstr "Marca aquesta versió com la versió vigent de l'origen."
+
+msgctxt "help:supplier.compliance.food.origin.version,document_confirmed:"
+msgid "Indica si esta versión está confirmada documentalmente."
+msgstr "Indica si aquesta versió està confirmada documentalment."
+
+msgctxt "help:supplier.compliance.food.origin.version,end_date:"
+msgid "Fecha de fin de esta versión de origen."
+msgstr "Data de fi d'aquesta versió d'origen."
+
+msgctxt "help:supplier.compliance.food.origin.version,notes:"
+msgid ""
+"Notas o aclaraciones de esta versión. Ejemplo: \"Cambio temporal por "
+"escasez\"."
+msgstr ""
+"Notes o aclariments d'aquesta versió. Exemple: \"Canvi temporal per "
+"escassetat\"."
+
+msgctxt "help:supplier.compliance.food.origin.version,origin:"
+msgid "Origen principal al que pertenece esta versión."
+msgstr "Origen principal al qual pertany aquesta versió."
+
+msgctxt "help:supplier.compliance.food.origin.version,percentage:"
+msgid "Porcentaje que aplica en esta versión. Ejemplo: 40.00."
+msgstr "Percentatge que s'aplica en aquesta versió. Exemple: 40.00."
+
+msgctxt "help:supplier.compliance.food.origin.version,start_date:"
+msgid "Fecha de inicio de esta versión de origen."
+msgstr "Data d'inici d'aquesta versió d'origen."
+
+msgctxt "help:supplier.compliance.packaging.compliance,authorized_foods:"
+msgid ""
+"Tipos de alimento autorizados por la declaración. Ejemplo: \"Productos de "
+"panadería\"."
+msgstr ""
+"Tipus d'aliment autoritzats per la declaració. Exemple: \"Productes de "
+"forneria\"."
+
+msgctxt "help:supplier.compliance.packaging.compliance,covered_materials:"
+msgid ""
+"Materiales o referencias cubiertas por la conformidad. Ejemplo: \"Papel "
+"kraft y ventana PE\"."
+msgstr ""
+"Materials o referències coberts per la declaració de conformitat. Exemple: "
+"«Paper kraft i finestra de PE»."
+
+msgctxt "help:supplier.compliance.packaging.compliance,current_version:"
+msgid "Versión actualmente vigente de la conformidad."
+msgstr "Versió actualment vigent de la conformitat."
+
+msgctxt "help:supplier.compliance.packaging.compliance,declared_regulation:"
+msgid "Normativa declarada por el proveedor. Ejemplo: \"Reg. (CE) 1935/2004\"."
+msgstr "Normativa declarada pel proveïdor. Exemple: \"Reg. (CE) 1935/2004\"."
+
+msgctxt "help:supplier.compliance.packaging.compliance,expired:"
+msgid "Indica si la conformidad vigente ya ha caducado."
+msgstr "Indica si la conformitat vigent ja ha caducat."
+
+msgctxt "help:supplier.compliance.packaging.compliance,expiry_date:"
+msgid "Fecha de caducidad del documento vigente. Ejemplo: 2027-03-15."
+msgstr "Data de caducitat del document vigent. Exemple: 2027-03-15."
+
+msgctxt "help:supplier.compliance.packaging.compliance,expiry_notice_days:"
+msgid ""
+"Días de antelación para pedir actualización antes de que caduque. Ejemplo: "
+"45."
+msgstr ""
+"Dies d'antelació per demanar una actualització abans que caduqui el "
+"document. Exemple: 45."
+
+msgctxt "help:supplier.compliance.packaging.compliance,issue_date:"
+msgid "Fecha de emisión del documento vigente. Ejemplo: 2026-03-15."
+msgstr "Data d'emissió del document vigent. Exemple: 2026-03-15."
+
+msgctxt "help:supplier.compliance.packaging.compliance,notes:"
+msgid "Observaciones de revisión o cobertura del documento."
+msgstr "Observacions de revisió o cobertura del document."
+
+msgctxt "help:supplier.compliance.packaging.compliance,record:"
+msgid "Registro de homologación al que pertenece esta conformidad de envase."
+msgstr ""
+"Registre d'homologació al qual pertany aquesta declaració de conformitat de "
+"l'envàs."
+
+msgctxt "help:supplier.compliance.packaging.compliance,reference:"
+msgid ""
+"Referencia o número de la declaración de conformidad. Ejemplo: \"DOC-"
+"CE-2026-014\"."
+msgstr ""
+"Referència o número de la declaració de conformitat. Exemple: \"DOC-"
+"CE-2026-014\"."
+
+msgctxt "help:supplier.compliance.packaging.compliance,request_update:"
+msgid ""
+"Se activa cuando la conformidad entra en el plazo de aviso para solicitar "
+"una nueva versión."
+msgstr ""
+"S'activa quan la conformitat entra en el termini d'avís per a demanar una "
+"nova versió."
+
+msgctxt "help:supplier.compliance.packaging.compliance,restrictions:"
+msgid ""
+"Restricciones de uso del documento. Ejemplo: \"No apto para alimentos "
+"grasos\"."
+msgstr ""
+"Restriccions d'ús del document. Exemple: «No apte per a aliments grassos»."
+
+msgctxt "help:supplier.compliance.packaging.compliance,review_date:"
+msgid ""
+"Fecha de revisión del documento, si el proveedor la indica. Ejemplo: "
+"2027-03-15."
+msgstr ""
+"Data de revisió del document, si el proveïdor ho indica. Exemple: "
+"2027-03-15."
+
+msgctxt "help:supplier.compliance.packaging.compliance,status:"
+msgid "Estado actual del documento de conformidad. Ejemplo: \"Valid\"."
+msgstr "Estat actual del document de conformitat. Exemple: «Vàlid»."
+
+msgctxt "help:supplier.compliance.packaging.compliance,versions:"
+msgid "Histórico de versiones de la declaración o certificado."
+msgstr "Historial de versions de la declaració o del certificat."
+
+msgctxt "help:supplier.compliance.packaging.compliance.version,attachments:"
+msgid ""
+"Archivos adjuntos de esta versión, como PDF firmado o ensayo relacionado."
+msgstr ""
+"Fitxers adjunts d'aquesta versió, com ara PDF signat o assaig relacionat."
+
+msgctxt ""
+"help:supplier.compliance.packaging.compliance.version,authorized_foods:"
+msgid "Alimentos autorizados en esta versión. Ejemplo: \"Pan y bollería\"."
+msgstr "Aliments autoritzats en aquesta versió. Exemple: «Pa i brioixeria»."
+
+msgctxt "help:supplier.compliance.packaging.compliance.version,compliance:"
+msgid "Conformidad principal a la que pertenece esta versión."
+msgstr "Declaració de conformitat principal a la qual pertany aquesta versió."
+
+msgctxt ""
+"help:supplier.compliance.packaging.compliance.version,covered_materials:"
+msgid "Materiales cubiertos en esta versión concreta."
+msgstr "Materials coberts en aquesta versió concreta."
+
+msgctxt "help:supplier.compliance.packaging.compliance.version,current:"
+msgid "Marca esta versión como la versión vigente del documento."
+msgstr "Marca aquesta versió com la versió vigent del document."
+
+msgctxt ""
+"help:supplier.compliance.packaging.compliance.version,declared_regulation:"
+msgid "Normativa citada en esta versión del documento."
+msgstr "Normativa citada en aquesta versió del document."
+
+msgctxt "help:supplier.compliance.packaging.compliance.version,expired:"
+msgid "Indica si esta versión ya ha caducado."
+msgstr "Indica si aquesta versió ja ha caducat."
+
+msgctxt "help:supplier.compliance.packaging.compliance.version,expiry_date:"
+msgid "Fecha de caducidad de esta versión."
+msgstr "Data de caducitat d'aquesta versió."
+
+msgctxt "help:supplier.compliance.packaging.compliance.version,issue_date:"
+msgid "Fecha de emisión de esta versión. Ejemplo: 2026-03-15."
+msgstr "Data d'emissió d'aquesta versió. Exemple: 2026-03-15."
+
+msgctxt "help:supplier.compliance.packaging.compliance.version,notes:"
+msgid "Observaciones de esta versión. Ejemplo: \"Sustituida por revisión 04\"."
+msgstr ""
+"Observacions d'aquesta versió. Exemple: «Substituïda per la revisió 04»."
+
+msgctxt ""
+"help:supplier.compliance.packaging.compliance.version,request_update:"
+msgid ""
+"Indica si esta versión entra en el periodo de aviso previo a la caducidad."
+msgstr ""
+"Indica si aquesta versió entra en el període d'avís previ a la caducitat."
+
+msgctxt "help:supplier.compliance.packaging.compliance.version,restrictions:"
+msgid "Limitaciones o exclusiones de esta versión."
+msgstr "Limitacions o exclusions d'aquesta versió."
+
+msgctxt "help:supplier.compliance.packaging.compliance.version,review_date:"
+msgid "Fecha de revisión de esta versión."
+msgstr "Data de revisió d'aquesta versió."
+
+msgctxt "help:supplier.compliance.packaging.compliance.version,status:"
+msgid "Estado documental de esta versión. Ejemplo: \"Superseded\"."
+msgstr "Estat documental d'aquesta versió. Exemple: «Substituït»."
+
+msgctxt "help:supplier.compliance.packaging.family,code:"
+msgid ""
+"Código interno para agrupar referencias similares. Ejemplo: \"BOLSAS-"
+"PAGES\"."
+msgstr "Codi intern per agrupar referències similars. Exemple: \"BOLSAS-PAGES\"."
+
+msgctxt "help:supplier.compliance.packaging.family,company:"
+msgid ""
+"Empresa a la que pertenece la familia de envases. Ejemplo: \"Valero Forn "
+"Tradicional, S. L.\"."
+msgstr ""
+"Empresa a la qual pertany la família d'envasos. Exemple: «Valero Forn "
+"Tradicional, S. L.»."
+
+msgctxt "help:supplier.compliance.packaging.family,material:"
+msgid "Material principal compartido por la familia. Ejemplo: \"Papel + PE\"."
+msgstr "Material principal que comparteix la família. Exemple: «Paper + PE»."
+
+msgctxt "help:supplier.compliance.packaging.family,name:"
+msgid "Nombre identificativo de la familia. Ejemplo: \"Bosses Pages\"."
+msgstr "Nom identificatiu de la família. Exemple: «Bosses Pages»."
+
+msgctxt "help:supplier.compliance.packaging.family,notes:"
+msgid ""
+"Observaciones generales de la familia. Ejemplo: \"Aplica la misma "
+"declaración de conformidad\"."
+msgstr ""
+"Observacions generals de la família. Exemple: \"Aplica la mateixa declaració"
+" de conformitat\"."
+
+msgctxt "help:supplier.compliance.packaging.family,party:"
+msgid ""
+"Proveedor al que se asocia la familia de envases. Ejemplo: \"DISCERMA DEL "
+"VALLES S.L.\"."
+msgstr ""
+"Proveïdor al qual s'associa la família d'envasos. Exemple: «DISCERMA DEL "
+"VALLES S.L.»."
+
+msgctxt "help:supplier.compliance.packaging.family,records:"
+msgid "Registros de homologación que usan esta familia de envases."
+msgstr "Registres d'homologació que utilitzen aquesta família d'envasos."
+
+msgctxt "help:supplier.compliance.packaging.migration_test,conform:"
+msgid "Marca si el ensayo cumple el límite aplicable."
+msgstr "Marca si l'assaig compleix el límit aplicable."
+
+msgctxt "help:supplier.compliance.packaging.migration_test,current_version:"
+msgid "Versión vigente del ensayo de migración."
+msgstr "Versió vigent de l'assaig de migració."
+
+msgctxt "help:supplier.compliance.packaging.migration_test,due:"
+msgid "Indica si la próxima revisión ya está vencida."
+msgstr "Indica si la propera revisió ja està vençuda."
+
+msgctxt "help:supplier.compliance.packaging.migration_test,duration:"
+msgid "Duración del ensayo. Ejemplo: \"10 días\"."
+msgstr "Durada de l'assaig. Exemple: «10 dies»."
+
+msgctxt "help:supplier.compliance.packaging.migration_test,food_simulant:"
+msgid "Simulante alimentario usado en el ensayo. Ejemplo: \"Simulante A\"."
+msgstr "Simulant alimentari usat en l'assaig. Exemple: \"Simulant A\"."
+
+msgctxt "help:supplier.compliance.packaging.migration_test,laboratory:"
+msgid "Laboratorio que realizó el ensayo. Ejemplo: \"Ainia\"."
+msgstr "Laboratori que va realitzar l'assaig. Exemple: \"Ainia\"."
+
+msgctxt "help:supplier.compliance.packaging.migration_test,limit_value:"
+msgid "Límite normativo comparado. Ejemplo: \"10 mg/dm2\"."
+msgstr "Límit normatiu comparat. Exemple: \"10 mg/dm2\"."
+
+msgctxt "help:supplier.compliance.packaging.migration_test,migration_type:"
+msgid "Tipo de ensayo realizado. Ejemplo: \"Global Migration\"."
+msgstr "Tipus d'assaig realitzat. Exemple: «Migració global»."
+
+msgctxt "help:supplier.compliance.packaging.migration_test,next_review_date:"
+msgid "Fecha prevista para repetir o revisar el ensayo. Ejemplo: 2027-02-01."
+msgstr "Data prevista per repetir o revisar l'assaig. Exemple: 2027-02-01."
+
+msgctxt "help:supplier.compliance.packaging.migration_test,notes:"
+msgid "Observaciones del ensayo o del criterio de revisión."
+msgstr "Observacions de l'assaig o del criteri de revisió."
+
+msgctxt "help:supplier.compliance.packaging.migration_test,record:"
+msgid "Registro de homologación al que pertenece este ensayo de migración."
+msgstr "Registre d'homologació al qual pertany aquest assaig de migració."
+
+msgctxt "help:supplier.compliance.packaging.migration_test,report_number:"
+msgid "Número del informe de ensayo. Ejemplo: \"MIG-2026-55\"."
+msgstr "Número de l'informe d'assaig. Exemple: \"MIG-2026-55\"."
+
+msgctxt "help:supplier.compliance.packaging.migration_test,request_update:"
+msgid ""
+"Se activa cuando la próxima revisión entra en el plazo de aviso configurado."
+msgstr ""
+"S'activa quan la propera revisió entra en el termini d'avís configurat."
+
+msgctxt "help:supplier.compliance.packaging.migration_test,result:"
+msgid "Resultado principal del ensayo. Ejemplo: \"2 mg/dm2\"."
+msgstr "Resultat principal de l'assaig. Exemple: \"2 mg/dm2\"."
+
+msgctxt ""
+"help:supplier.compliance.packaging.migration_test,review_notice_days:"
+msgid ""
+"Días de antelación para avisar antes de la próxima revisión. Ejemplo: 60."
+msgstr "Dies d'antelació per avisar abans de la propera revisió. Exemple: 60."
+
+msgctxt "help:supplier.compliance.packaging.migration_test,temperature:"
+msgid "Temperatura aplicada en el ensayo. Ejemplo: \"40 C\"."
+msgstr "Temperatura aplicada a l'assaig. Exemple: \"40 C\"."
+
+msgctxt "help:supplier.compliance.packaging.migration_test,test_date:"
+msgid "Fecha de realización del ensayo. Ejemplo: 2026-02-01."
+msgstr "Data de realització de l'assaig. Exemple: 2026-02-01."
+
+msgctxt "help:supplier.compliance.packaging.migration_test,versions:"
+msgid "Histórico de versiones del ensayo de migración."
+msgstr "Historial de versions de l'assaig de migració."
+
+msgctxt ""
+"help:supplier.compliance.packaging.migration_test.version,attachments:"
+msgid ""
+"Adjuntos asociados a esta versión, como informe PDF o hoja de resultados."
+msgstr ""
+"Adjunts associats a aquesta versió, com ara informe PDF o full de resultats."
+
+msgctxt "help:supplier.compliance.packaging.migration_test.version,conform:"
+msgid "Marca si esta versión cumple con el límite definido."
+msgstr "Marca si aquesta versió compleix el límit definit."
+
+msgctxt "help:supplier.compliance.packaging.migration_test.version,current:"
+msgid "Marca esta versión como la vigente para el ensayo."
+msgstr "Marca aquesta versió com la vigent per a l'assaig."
+
+msgctxt "help:supplier.compliance.packaging.migration_test.version,due:"
+msgid "Indica si esta versión ya ha superado su fecha de revisión."
+msgstr "Indica si aquesta versió ja ha superat la data de revisió."
+
+msgctxt "help:supplier.compliance.packaging.migration_test.version,duration:"
+msgid "Duración declarada en esta versión. Ejemplo: \"2 h\"."
+msgstr "Durada declarada en aquesta versió. Exemple: \"2 h\"."
+
+msgctxt ""
+"help:supplier.compliance.packaging.migration_test.version,food_simulant:"
+msgid "Simulante usado en esta versión. Ejemplo: \"B\"."
+msgstr "Simulant usat en aquesta versió. Exemple: \"B\"."
+
+msgctxt ""
+"help:supplier.compliance.packaging.migration_test.version,laboratory:"
+msgid "Laboratorio de esta versión. Ejemplo: \"SGS\"."
+msgstr "Laboratori d'aquesta versió. Exemple: «SGS»."
+
+msgctxt ""
+"help:supplier.compliance.packaging.migration_test.version,limit_value:"
+msgid "Límite aplicado en esta versión. Ejemplo: \"<= 10 mg/dm2\"."
+msgstr "Límit aplicat en aquesta versió. Exemple: \"<= 10 mg/dm2\"."
+
+msgctxt ""
+"help:supplier.compliance.packaging.migration_test.version,migration_test:"
+msgid "Ensayo principal al que pertenece esta versión."
+msgstr "Assaig principal al qual pertany aquesta versió."
+
+msgctxt ""
+"help:supplier.compliance.packaging.migration_test.version,migration_type:"
+msgid "Tipo de ensayo registrado en esta versión."
+msgstr "Tipus d'assaig registrat en aquesta versió."
+
+msgctxt ""
+"help:supplier.compliance.packaging.migration_test.version,next_review_date:"
+msgid "Fecha prevista para revisar o repetir esta versión del ensayo."
+msgstr "Data prevista per revisar o repetir aquesta versió de l'assaig."
+
+msgctxt "help:supplier.compliance.packaging.migration_test.version,notes:"
+msgid "Notas de esta versión del ensayo."
+msgstr "Notes d'aquesta versió d'assaig."
+
+msgctxt ""
+"help:supplier.compliance.packaging.migration_test.version,report_number:"
+msgid "Número del informe en esta versión. Ejemplo: \"SGS-MIG-11\"."
+msgstr "Número de l'informe en aquesta versió. Exemple: \"SGS-MIG-11\"."
+
+msgctxt ""
+"help:supplier.compliance.packaging.migration_test.version,request_update:"
+msgid ""
+"Indica si esta versión entra en el plazo de aviso previo a la revisión."
+msgstr ""
+"Indica si aquesta versió entra en el termini d'avís previ a la revisió."
+
+msgctxt "help:supplier.compliance.packaging.migration_test.version,result:"
+msgid "Resultado de esta versión. Ejemplo: \"Conforme\"."
+msgstr "Resultat d'aquesta versió. Exemple: \"Conforme\"."
+
+msgctxt ""
+"help:supplier.compliance.packaging.migration_test.version,temperature:"
+msgid "Temperatura declarada en esta versión. Ejemplo: \"70 C\"."
+msgstr "Temperatura declarada en aquesta versió. Exemple: \"70 C\"."
+
+msgctxt "help:supplier.compliance.packaging.migration_test.version,test_date:"
+msgid "Fecha del ensayo en esta versión."
+msgstr "Data de l'assaig en aquesta versió."
+
+msgctxt ""
+"help:supplier.compliance.packaging.specification,additional_materials:"
+msgid "Materiales adicionales o multicapa. Ejemplo: \"Ventana PE transparente\"."
+msgstr ""
+"Materials addicionals o multicapa. Exemple: «Finestra de PE transparent»."
+
+msgctxt "help:supplier.compliance.packaging.specification,authorized_foods:"
+msgid ""
+"Alimentos para los que está autorizado el uso. Ejemplo: \"Pan y bollería\"."
+msgstr ""
+"Aliments per als quals està autoritzat l'ús. Exemple: «Pa i brioixeria»."
+
+msgctxt "help:supplier.compliance.packaging.specification,contact_type:"
+msgid ""
+"Tipo de contacto con el alimento. Ejemplo: \"Direct\" para una bolsa de pan."
+msgstr ""
+"Tipus de contacte amb l'aliment. Exemple: «Directe» per a una bossa de pa."
+
+msgctxt "help:supplier.compliance.packaging.specification,dimensions:"
+msgid "Medidas del envase. Ejemplo: \"40x31+4 cm\"."
+msgstr "Mides de l'envàs. Exemple: \"40x31+4 cm\"."
+
+msgctxt "help:supplier.compliance.packaging.specification,food_contact:"
+msgid ""
+"Marca si el material entra en contacto directo o potencial con el alimento."
+msgstr ""
+"Marca si el material entra en contacte directe o potencial amb l'aliment."
+
+msgctxt "help:supplier.compliance.packaging.specification,grammage:"
+msgid "Gramaje o peso por superficie/material. Ejemplo: \"70 g/m2\"."
+msgstr "Gramatge o pes per superfície/material. Exemple: \"70 g/m2\"."
+
+msgctxt "help:supplier.compliance.packaging.specification,kind:"
+msgid "Tipo principal de envase o embalaje. Ejemplo: \"Bag\"."
+msgstr "Tipus principal d'envàs o embalatge. Exemple: «Bossa»."
+
+msgctxt "help:supplier.compliance.packaging.specification,notes:"
+msgid ""
+"Observaciones técnicas adicionales. Ejemplo: \"Bolsa pan payés Carrefour\"."
+msgstr ""
+"Observacions tècniques addicionals. Exemple: «Bossa de pa de pagès "
+"Carrefour»."
+
+msgctxt "help:supplier.compliance.packaging.specification,primary_material:"
+msgid "Material principal del envase. Ejemplo: \"Kraft\"."
+msgstr "Material principal de l'envàs. Exemple: \"Kraft\"."
+
+msgctxt "help:supplier.compliance.packaging.specification,record:"
+msgid "Registro de homologación al que pertenece esta especificación."
+msgstr "Registre d'homologació al qual pertany aquesta especificació."
+
+msgctxt "help:supplier.compliance.packaging.specification,recycled:"
+msgid "Indica si el envase incluye material reciclado."
+msgstr "Indica si l'envàs inclou material reciclat."
+
+msgctxt ""
+"help:supplier.compliance.packaging.specification,recycled_percentage:"
+msgid "Porcentaje de material reciclado. Ejemplo: 30.00."
+msgstr "Percentatge de material reciclat. Exemple: 30.00."
+
+msgctxt "help:supplier.compliance.packaging.specification,use_conditions:"
+msgid ""
+"Condiciones de uso o limitaciones. Ejemplo: \"Temperatura ambiente, uso "
+"monodosis\"."
+msgstr ""
+"Condicions d'ús o limitacions. Exemple: «Temperatura ambient, ús monodosi»."
+
+msgctxt "help:supplier.compliance.record,affected_open_purchases:"
+msgid "Number of open purchases currently using this item. Example: 5."
+msgstr "Nombre de compres obertes que inclouen aquest article. Exemple: 5."
+
+msgctxt "help:supplier.compliance.record,attachments:"
+msgid ""
+"Files attached directly to the record. Example: general supplier PDFs or "
+"audit notes."
+msgstr ""
+"Fitxers adjunts directament al registre. Exemple: documents generals del "
+"proveïdor en PDF o notes d'auditoria."
+
+msgctxt "help:supplier.compliance.record,authorized_by:"
+msgid ""
+"User that approved the withdrawal or special decision. Example: quality "
+"manager."
+msgstr ""
+"Usuari que va aprovar la retirada o la decisió especial. Exemple: "
+"responsable de qualitat."
+
+msgctxt "help:supplier.compliance.record,certificates:"
+msgid "Certificates linked to this record. Example: IFS or GRS."
+msgstr "Certificats vinculats a aquest registre. Exemple: IFS o GRS."
+
+msgctxt "help:supplier.compliance.record,code:"
+msgid ""
+"Internal or supplier code used to identify the article. Example: FT0101 or "
+"946."
+msgstr ""
+"Codi intern o del proveïdor que identifica l'article. Exemple: FT0101 o 946."
+
+msgctxt "help:supplier.compliance.record,company:"
+msgid ""
+"Company that owns the compliance record. Example: Valero Forn Tradicional, "
+"S. L."
+msgstr ""
+"Empresa que té el registre d'homologació. Exemple: Valero Forn Tradicional, "
+"S.L."
+
+msgctxt "help:supplier.compliance.record,contact_mechanisms:"
+msgid ""
+"Alert or crisis contacts copied from the supplier. Example: quality email "
+"and emergency phone."
+msgstr ""
+"Contactes per a alertes o crisis copiats de la fitxa del proveïdor. Exemple:"
+" correu de qualitat i telèfon d'emergència."
+
+msgctxt "help:supplier.compliance.record,draft_purchases:"
+msgid "Number of draft or quotation purchases for this item."
+msgstr "Nombre de compres d'aquest article en estat d'esborrany o pressupost."
+
+msgctxt "help:supplier.compliance.record,end_date:"
+msgid ""
+"Optional end date for the whole approval. Example: a temporary trial "
+"material valid until month end."
+msgstr ""
+"Data de fi opcional de l'homologació. Exemple: un material de prova vàlid "
+"fins a final de mes."
+
+msgctxt "help:supplier.compliance.record,existing_stock:"
+msgid "Current stock of the linked internal product. Example: 120 kg."
+msgstr "Estoc actual del producte intern vinculat. Exemple: 120 kg."
+
+msgctxt "help:supplier.compliance.record,expired:"
+msgid "Checked when the record end date is already in the past."
+msgstr "Indica si ja ha passat la data de fi del registre."
+
+msgctxt "help:supplier.compliance.record,expired_documents:"
+msgid "Checked when any linked document or analysis is expired."
+msgstr ""
+"Indica si ha caducat algun document o alguna anàlisi vinculats al registre."
+
+msgctxt "help:supplier.compliance.record,external_article_name:"
+msgid ""
+"Supplier article name when it differs from the internal name. Example: Mix "
+"Atrian Vitamina 50%."
+msgstr ""
+"Nom de l'article del proveïdor quan difereix del nom intern. Exemple: Mix "
+"Atrian Vitamina 50%."
+
+msgctxt "help:supplier.compliance.record,food_allergens:"
+msgid ""
+"Normalized allergen declaration for the item. Example: Gluten contains, "
+"Sesame may contain."
+msgstr ""
+"Declaració normalitzada d'al·lèrgens de l'article. Exemple: conté gluten i "
+"pot contenir sèsam."
+
+msgctxt "help:supplier.compliance.record,food_analyses:"
+msgid ""
+"Analyses requested for food control. Example: contaminants or microbiology."
+msgstr ""
+"Anàlisis sol·licitades per al control alimentari. Exemple: contaminants o "
+"microbiologia."
+
+msgctxt "help:supplier.compliance.record,food_health_registrations:"
+msgid ""
+"Food registrations or sanitary registrations of the supplier. Example: RGS "
+"31.002872/B."
+msgstr ""
+"Registres d'aliments o registres sanitaris del proveïdor. Exemple: RGS "
+"31.002872/B."
+
+msgctxt "help:supplier.compliance.record,food_origins:"
+msgid ""
+"Ingredient origins declared by the supplier. Example: Egypt 100 percent for "
+"yeast."
+msgstr ""
+"Orígens dels ingredients declarats pel proveïdor. Exemple: el 100 % del "
+"llevat prové d'Egipte."
+
+msgctxt "help:supplier.compliance.record,name:"
+msgid "Name of the approved item. Example: Semillas Atrian vitamina."
+msgstr "Nom de l'article aprovat. Exemple: Semillas Atrian vitamina."
+
+msgctxt "help:supplier.compliance.record,needs_review:"
+msgid "Checked when any linked document needs review or update."
+msgstr "Indica si cal revisar o actualitzar algun document vinculat."
+
+msgctxt "help:supplier.compliance.record,notes:"
+msgid ""
+"Free notes about the approval. Example: source sheet, pending actions or "
+"line restrictions."
+msgstr ""
+"Notes de text lliure sobre l'homologació. Exemple: fitxa d'origen, accions "
+"pendents o restriccions de línia."
+
+msgctxt "help:supplier.compliance.record,packaging_compliances:"
+msgid ""
+"Declarations of conformity for packaging. Example: EU 1935/2004 statement."
+msgstr ""
+"Declaracions de conformitat dels envasos. Exemple: declaració UE 1935/2004."
+
+msgctxt "help:supplier.compliance.record,packaging_family:"
+msgid ""
+"Optional packaging family that groups several items under the same supplier."
+" Example: paper bags family."
+msgstr ""
+"Família d'envasos opcional que agrupa diversos articles d'un mateix "
+"proveïdor. Exemple: família de bosses de paper."
+
+msgctxt "help:supplier.compliance.record,packaging_migration_tests:"
+msgid ""
+"Migration studies linked to the record. Example: global migration report."
+msgstr ""
+"Estudis de migració relacionats amb el registre. Exemple: informe de "
+"migració global."
+
+msgctxt "help:supplier.compliance.record,packaging_specifications:"
+msgid ""
+"Technical packaging specifications. Example: kraft bag, direct food contact."
+msgstr ""
+"Especificacions tècniques de l'envàs. Exemple: bossa de paper kraft en "
+"contacte directe amb els aliments."
+
+msgctxt "help:supplier.compliance.record,party:"
+msgid "Approved supplier for this record. Example: APLIENA S.A."
+msgstr "Proveïdor aprovat per a aquest registre. Exemple: APLIENA S.A."
+
+msgctxt "help:supplier.compliance.record,past_purchases:"
+msgid "Number of historical purchases already received or completed."
+msgstr "Nombre de compres històriques ja rebudes o acabades."
+
+msgctxt "help:supplier.compliance.record,pending_receipt_purchases:"
+msgid "Number of confirmed or processing purchases still waiting for receipt."
+msgstr "Nombre de compres confirmades o en procés pendents de recepció."
+
+msgctxt "help:supplier.compliance.record,product_supplier:"
+msgid ""
+"Supplier product card linked to the record. Example: supplier code 946 for "
+"APLIENA."
+msgstr ""
+"Fitxa del producte del proveïdor vinculada al registre. Exemple: codi de "
+"proveïdor 946 per a APLIENA."
+
+msgctxt "help:supplier.compliance.record,product_template:"
+msgid ""
+"Internal product affected by this compliance record. Example: the template "
+"[MX0118] Mix Atrian Vitamina 50%."
+msgstr ""
+"Producte intern afectat per aquest registre d'homologació. Exemple: la "
+"plantilla [MX0118] Mix Atrian Vitamina 50%."
+
+msgctxt "help:supplier.compliance.record,purchase_blocked:"
+msgid "Checked when the record can not be used in new purchases."
+msgstr "Indica si el registre no es pot utilitzar en compres noves."
+
+msgctxt "help:supplier.compliance.record,replacement_record:"
+msgid ""
+"Approved replacement record to use in new purchases. Example: new version of"
+" the same flour mix."
+msgstr ""
+"Registre de substitució aprovat per a usar en noves compres. Exemple: nova "
+"versió de la mateixa mescla de farina."
+
+msgctxt "help:supplier.compliance.record,request_update:"
+msgid "Checked when some linked document is within its warning window."
+msgstr "Indica si algun document vinculat es troba dins del període d'avís."
+
+msgctxt "help:supplier.compliance.record,requirements:"
+msgid ""
+"Document and declaration requirements for this record. Example: technical "
+"sheet, OGM declaration and questionnaire."
+msgstr ""
+"Documents i declaracions que requereix aquest registre. Exemple: fitxa "
+"tècnica, declaració d'OGM i qüestionari."
+
+msgctxt "help:supplier.compliance.record,scope_type:"
+msgid "Business scope of the record. Example: Raw Material or Packaging."
+msgstr "Àmbit del registre. Exemple: matèria primera o envasos."
+
+msgctxt "help:supplier.compliance.record,start_date:"
+msgid ""
+"Date from which the approval is valid. Example: the day the supplier was "
+"homologated."
+msgstr ""
+"Data a partir de la qual és vàlida l'homologació. Exemple: la data "
+"d'homologació del proveïdor."
+
+msgctxt "help:supplier.compliance.record,state:"
+msgid ""
+"Operational state of the record. Example: Approved for active use or "
+"Withdrawn when purchases must stop."
+msgstr ""
+"Estat operatiu del registre. Exemple: «Aprovat» quan es pot utilitzar o "
+"«Retirat» quan cal aturar les compres."
+
+msgctxt "help:supplier.compliance.record,state_history:"
+msgid ""
+"Chronological log of state changes for this compliance record. Example: "
+"Draft to Approved on the homologation date."
+msgstr ""
+"Historial de canvis d'estat d'aquest registre d'homologació. Exemple: pas "
+"d'«Esborrany» a «Aprovat» en la data d'homologació."
+
+msgctxt "help:supplier.compliance.record,withdrawal_date:"
+msgid "Date on which the item was withdrawn. Example: 2026-08-04."
+msgstr "Data de retirada de l'article. Exemple: 2026-08-04."
+
+msgctxt "help:supplier.compliance.record,withdrawal_reason:"
+msgid "Why the item was withdrawn. Example: missing updated technical sheet."
+msgstr ""
+"Motiu de la retirada de l'article. Exemple: manca de fitxa tècnica "
+"actualitzada."
+
+msgctxt "help:supplier.compliance.record.state.history,changed_at:"
+msgid "Date and time when the transition was recorded."
+msgstr "Data i hora en què es va registrar la transició."
+
+msgctxt "help:supplier.compliance.record.state.history,changed_by:"
+msgid "User who triggered the state change. Example: quality manager."
+msgstr "Usuari que va provocar el canvi d'estat. Exemple: gestor de qualitat."
+
+msgctxt "help:supplier.compliance.record.state.history,from_state:"
+msgid "Previous state before the transition. Example: Draft."
+msgstr "Estat anterior a la transició. Exemple: Esborrany."
+
+msgctxt "help:supplier.compliance.record.state.history,record:"
+msgid "Compliance record whose state changed."
+msgstr "Registre d'homologació que ha canviat d'estat."
+
+msgctxt "help:supplier.compliance.record.state.history,to_state:"
+msgid "New state after the transition. Example: Approved."
+msgstr "Nou estat després de la transició. Exemple: Aprovat."
+
+msgctxt "help:supplier.compliance.requirement,current_version:"
+msgid "Current version used to compute the visible status."
+msgstr "Versió actual emprada per a calcular l'estat visible."
+
+msgctxt "help:supplier.compliance.requirement,document_date:"
+msgid "Date shown on the current document. Example: 2026-07-15."
+msgstr "Data mostrada en el document actual. Exemple: 2026-07-15."
+
+msgctxt "help:supplier.compliance.requirement,expired:"
+msgid "Checked when the current version expiry date is already past."
+msgstr "Indica si ha caducat la versió actual."
+
+msgctxt "help:supplier.compliance.requirement,expiry_date:"
+msgid "Expiry date of the current document when applicable."
+msgstr "Data de caducitat del document actual, si escau."
+
+msgctxt "help:supplier.compliance.requirement,record:"
+msgid "Compliance record that owns this requirement."
+msgstr "Registre d'homologació al qual pertany aquest requisit."
+
+msgctxt "help:supplier.compliance.requirement,request_update:"
+msgid "Checked when the current version is inside its warning window."
+msgstr "Indica si la versió actual és dins del període d'avís."
+
+msgctxt "help:supplier.compliance.requirement,requirement_type:"
+msgid "Requirement requested for the record. Example: Technical Sheet."
+msgstr "Requisit del registre. Exemple: fitxa tècnica."
+
+msgctxt "help:supplier.compliance.requirement,status:"
+msgid "Current status of the requirement. Example: Valid or Pending."
+msgstr "Estat actual del requisit. Exemple: «Vàlid» o «Pendent»."
+
+msgctxt "help:supplier.compliance.requirement,value:"
+msgid ""
+"Free text or reference captured from the document. Example: 45217 or Si en "
+"FT."
+msgstr ""
+"Text lliure o referència extrets del document. Exemple: 45217 o «Sí a la "
+"fitxa tècnica»."
+
+msgctxt "help:supplier.compliance.requirement,version:"
+msgid "Current revision label. Example: Rev. 03."
+msgstr "Etiqueta de revisió actual. Exemple: Rev. 03."
+
+msgctxt "help:supplier.compliance.requirement,versions:"
+msgid "History of received versions for this requirement."
+msgstr "Historial de versions rebudes per a aquest requisit."
+
+msgctxt "help:supplier.compliance.requirement.type,code:"
+msgid "Short identifier for the requirement type. Example: FT or OGM."
+msgstr "Identificador curt per al tipus de requisit. Exemple: FT o OGM."
+
+msgctxt "help:supplier.compliance.requirement.type,description:"
+msgid ""
+"Internal guidance for this requirement type. Example: applies only to food "
+"suppliers."
+msgstr ""
+"Orientació interna per a aquest tipus de requisit. Exemple: s'aplica només "
+"als proveïdors d'aliments."
+
+msgctxt "help:supplier.compliance.requirement.type,expiry_notice_days:"
+msgid ""
+"Days in advance to request an update. Example: 30 sends the warning one "
+"month before expiry."
+msgstr ""
+"Dies d'antelació per demanar una actualització. Exemple: amb el valor 30, "
+"s'envia l'avís un mes abans de la caducitat."
+
+msgctxt "help:supplier.compliance.requirement.type,kind:"
+msgid ""
+"Functional group of the requirement. Example: use Document for a technical "
+"sheet and Declaration for allergen statements."
+msgstr ""
+"Grup funcional del requisit. Exemple: selecciona «Document» per a una fitxa "
+"tècnica i «Declaració» per a una declaració d'al·lèrgens."
+
+msgctxt "help:supplier.compliance.requirement.type,name:"
+msgid ""
+"Requirement type name. Example: Technical Sheet or Non GMO Declaration."
+msgstr ""
+"Nom del tipus de requisit. Exemple: fitxa tècnica o declaració d'absència "
+"d'OGM."
+
+msgctxt "help:supplier.compliance.requirement.type,requires_document:"
+msgid ""
+"Mark this when an attachment is expected. Example: a signed PDF for the "
+"questionnaire."
+msgstr ""
+"Marca aquesta opció si cal adjuntar un fitxer. Exemple: un PDF signat del "
+"qüestionari."
+
+msgctxt "help:supplier.compliance.requirement.type,tracks_expiry:"
+msgid ""
+"Enable this when the requirement can expire. Example: annual supplier "
+"questionnaire."
+msgstr ""
+"Activa aquesta opció si el requisit pot caducar. Exemple: qüestionari anual "
+"del proveïdor."
+
+msgctxt "help:supplier.compliance.requirement.version,attachments:"
+msgid ""
+"Files for this version. Example: scanned PDF of the updated technical sheet."
+msgstr ""
+"Fitxers d'aquesta versió. Exemple: còpia escanejada en PDF de la fitxa "
+"tècnica actualitzada."
+
+msgctxt "help:supplier.compliance.requirement.version,current:"
+msgid ""
+"Enable this for the active version. Example: only the latest approved "
+"revision should be current."
+msgstr ""
+"Activa aquesta opció per a la versió vigent. Exemple: només hauria d'estar "
+"vigent l'última revisió aprovada."
+
+msgctxt "help:supplier.compliance.requirement.version,document_date:"
+msgid "Date printed on this version of the document."
+msgstr "Data impresa en aquesta versió del document."
+
+msgctxt "help:supplier.compliance.requirement.version,expired:"
+msgid "Checked when this version expiry date is already past."
+msgstr "Indica si aquesta versió ja ha caducat."
+
+msgctxt "help:supplier.compliance.requirement.version,expiry_date:"
+msgid "Expiry date of this version when the document expires."
+msgstr "Data de caducitat d'aquesta versió si el document caduca."
+
+msgctxt "help:supplier.compliance.requirement.version,notes:"
+msgid ""
+"Comments about this specific version. Example: received by email without "
+"signature."
+msgstr ""
+"Comentaris sobre aquesta versió específica. Exemple: rebut per correu "
+"electrònic sense signatura."
+
+msgctxt "help:supplier.compliance.requirement.version,request_update:"
+msgid "Checked when this version should be renewed soon."
+msgstr "Indica si aviat caldrà renovar aquesta versió."
+
+msgctxt "help:supplier.compliance.requirement.version,requirement:"
+msgid "Parent requirement of this version line."
+msgstr "Requisit al qual pertany aquesta versió."
+
+msgctxt "help:supplier.compliance.requirement.version,status:"
+msgid ""
+"Status of this version. Example: Pending while waiting for the new signed "
+"file."
+msgstr ""
+"Estat d'aquesta versió. Exemple: «Pendent» mentre s'espera el fitxer nou "
+"signat."
+
+msgctxt "help:supplier.compliance.requirement.version,value:"
+msgid ""
+"Captured value of this version. Example: certificate number or free text "
+"response."
+msgstr ""
+"Valor capturat d'aquesta versió. Exemple: número de certificat o resposta de"
+" text lliure."
+
+msgctxt "help:supplier.compliance.requirement.version,version:"
+msgid "Revision of this version line. Example: Rev. 04."
+msgstr "Revisió d'aquesta línia de versió. Exemple: Rev. 04."
+
+msgctxt "help:supplier.compliance.scheme,code:"
+msgid "Short code for the scheme. Example: IFS."
+msgstr "Codi curt de l'esquema. Exemple: IFS."
+
+msgctxt "help:supplier.compliance.scheme,description:"
+msgid ""
+"Internal notes about the scheme. Example: requested only for recycled "
+"content suppliers."
+msgstr ""
+"Notes internes sobre l'esquema. Exemple: només es demana per als proveïdors "
+"de contingut reciclat."
+
+msgctxt "help:supplier.compliance.scheme,expiry_notice_days:"
+msgid "Days before certificate expiry to request renewal. Example: 45."
+msgstr ""
+"Dies d'antelació per sol·licitar la renovació abans que caduqui el "
+"certificat. Exemple: 45."
+
+msgctxt "help:supplier.compliance.scheme,name:"
+msgid "Certification scheme name. Example: IFS, GRS or FSC."
+msgstr "Nom de l'esquema de certificació. Exemple: IFS, GRS o FSC."
+
+msgctxt "help:supplier.compliance.scope.type,code:"
+msgid "Short code used in imports and filters. Example: MP or ENVASE."
+msgstr "Codi curt usat en les importacions i filtres. Exemple: MP o ENVASE."
+
+msgctxt "help:supplier.compliance.scope.type,description:"
+msgid ""
+"Internal explanation of when to use this scope type. Example: used for food "
+"contact packaging suppliers."
+msgstr ""
+"Explicació interna de quan usar aquest tipus d'abast. Exemple: usat per als "
+"proveïdors d'envasos de contacte amb aliments."
+
+msgctxt "help:supplier.compliance.scope.type,name:"
+msgid "Scope type name shown to users. Example: Raw Material or Packaging."
+msgstr ""
+"Nom del tipus d'abast que es mostra als usuaris. Exemple: matèria primera o "
+"envasos."
+
+msgctxt "help:supplier.compliance.scope.type,product_required:"
+msgid ""
+"Enable this when the compliance record must be linked to a product. Example:"
+" raw materials usually require a product."
+msgstr ""
+"Activa aquesta opció si cal vincular el registre d'homologació a un "
+"producte. Exemple: les matèries primeres solen requerir un producte."
+
+msgctxt "help:supplier.compliance.template,certificates:"
+msgid "Certificates created automatically from this template. Example: IFS."
+msgstr ""
+"Certificats creats automàticament a partir d'aquesta plantilla. Exemple: "
+"IFS."
+
+msgctxt "help:supplier.compliance.template,company:"
+msgid ""
+"Company that owns this template. Example: Valero Forn Tradicional, S. L."
+msgstr ""
+"Empresa que té aquesta plantilla. Exemple: Valero Forn Tradicional, S.L."
+
+msgctxt "help:supplier.compliance.template,food_analyses:"
+msgid ""
+"Food analyses created automatically from this template. Example: "
+"Contaminants."
+msgstr ""
+"Anàlisis alimentàries creades automàticament a partir d'aquesta plantilla. "
+"Exemple: contaminants."
+
+msgctxt "help:supplier.compliance.template,name:"
+msgid "Template name. Example: Raw Material Ingredients."
+msgstr "Nom de la plantilla. Exemple: ingredients de la matèria primera."
+
+msgctxt "help:supplier.compliance.template,notes:"
+msgid ""
+"Optional notes about the template. Example: use for all cereal mixes from "
+"external suppliers."
+msgstr ""
+"Notes opcionals sobre la plantilla. Exemple: utilitza-la per a totes les "
+"barreges de cereals de proveïdors externs."
+
+msgctxt "help:supplier.compliance.template,packaging_compliances:"
+msgid ""
+"Packaging declarations created automatically from this template. Example: "
+"food contact declaration."
+msgstr ""
+"Declaracions d'envasos creades automàticament a partir d'aquesta plantilla. "
+"Exemple: declaració de contacte amb aliments."
+
+msgctxt "help:supplier.compliance.template,packaging_migration_tests:"
+msgid ""
+"Migration tests created automatically from this template. Example: global "
+"migration."
+msgstr ""
+"Assaigs de migració creats automàticament a partir d'aquesta plantilla. "
+"Exemple: migració global."
+
+msgctxt "help:supplier.compliance.template,product_category:"
+msgid ""
+"Optional product category to narrow the template. Example: Ingredients."
+msgstr ""
+"Categoria de producte opcional per delimitar l'aplicació de la plantilla. "
+"Exemple: ingredients."
+
+msgctxt "help:supplier.compliance.template,requirements:"
+msgid ""
+"Requirement types created automatically from this template. Example: "
+"Technical Sheet and Allergen Declaration."
+msgstr ""
+"Tipus de requisits creats automàticament a partir d'aquesta plantilla. "
+"Exemple: fitxa tècnica i declaració d'al·lèrgens."
+
+msgctxt "help:supplier.compliance.template,scope_type:"
+msgid "Scope where the template applies. Example: Raw Material."
+msgstr "Àmbit d'aplicació de la plantilla. Exemple: matèria primera."
+
+msgctxt "help:supplier.compliance.template.certificate,scheme:"
+msgid "Certification scheme created by the template. Example: IFS."
+msgstr "Sistema de certificació creat per la plantilla. Exemple: IFS."
+
+msgctxt "help:supplier.compliance.template.certificate,template:"
+msgid "Template that owns this certificate line."
+msgstr "Plantilla a la qual pertany aquesta línia de certificat."
+
+msgctxt "help:supplier.compliance.template.food.analysis,analysis_type:"
+msgid "Analysis name created by the template. Example: Contaminants."
+msgstr "Nom de l'anàlisi creada per la plantilla. Exemple: contaminants."
+
+msgctxt "help:supplier.compliance.template.food.analysis,review_notice_days:"
+msgid "Days before next review to request a new analysis. Example: 20."
+msgstr ""
+"Dies d'antelació respecte de la revisió següent per demanar una nova "
+"anàlisi. Exemple: 20."
+
+msgctxt "help:supplier.compliance.template.food.analysis,template:"
+msgid "Template that owns this analysis line."
+msgstr "Plantilla a la qual pertany aquesta línia d'anàlisi."
+
+msgctxt ""
+"help:supplier.compliance.template.packaging.compliance,declared_regulation:"
+msgid "Regulation expected on the declaration. Example: 1935/2004."
+msgstr "Normativa que ha de constar a la declaració. Exemple: 1935/2004."
+
+msgctxt ""
+"help:supplier.compliance.template.packaging.compliance,expiry_notice_days:"
+msgid "Days before expiry to request a new declaration. Example: 90."
+msgstr ""
+"Dies d'antelació per demanar una nova declaració abans de la caducitat. "
+"Exemple: 90."
+
+msgctxt "help:supplier.compliance.template.packaging.compliance,reference:"
+msgid "Optional reference prefilled on the record. Example: DOC-001."
+msgstr ""
+"Referència opcional emplenada prèviament al registre. Exemple: DOC-001."
+
+msgctxt "help:supplier.compliance.template.packaging.compliance,template:"
+msgid "Template that owns this packaging compliance line."
+msgstr "Plantilla a la qual pertany aquesta línia de conformitat de l'envàs."
+
+msgctxt ""
+"help:supplier.compliance.template.packaging.migration_test,migration_type:"
+msgid "Migration test expected on the record. Example: Global Migration."
+msgstr "Assaig de migració previst al registre. Exemple: migració global."
+
+msgctxt ""
+"help:supplier.compliance.template.packaging.migration_test,review_notice_days:"
+msgid "Days before next review to request a new test. Example: 60."
+msgstr ""
+"Dies d'antelació respecte de la revisió següent per demanar un nou assaig. "
+"Exemple: 60."
+
+msgctxt "help:supplier.compliance.template.packaging.migration_test,template:"
+msgid "Template that owns this migration test line."
+msgstr "Plantilla a la qual pertany aquesta línia d'assaig de migració."
+
+msgctxt "help:supplier.compliance.template.requirement,requirement_type:"
+msgid "Requirement created by the template. Example: Technical Sheet."
+msgstr "Requisit creat per la plantilla. Exemple: Fitxa tècnica."
+
+msgctxt "help:supplier.compliance.template.requirement,template:"
+msgid "Template that owns this requirement line."
+msgstr "Plantilla a la qual pertany aquesta línia de requisits."
+
+msgctxt "model:ir.model.button,string:certificate_new_version_button"
+msgid "New Version"
+msgstr "Nova versió"
+
+msgctxt "model:ir.model.button,string:food_analysis_new_version_button"
+msgid "New Version"
+msgstr "Nova versió"
+
+msgctxt ""
+"model:ir.model.button,string:food_health_registration_new_version_button"
+msgid "New Version"
+msgstr "Nova versió"
+
+msgctxt "model:ir.model.button,string:food_origin_new_version_button"
+msgid "New Version"
+msgstr "Nova versió"
+
+msgctxt "model:ir.model.button,string:packaging_compliance_new_version_button"
+msgid "New Version"
+msgstr "Nova versió"
+
+msgctxt ""
+"model:ir.model.button,string:packaging_migration_test_new_version_button"
+msgid "New Version"
+msgstr "Nova versió"
+
+msgctxt "model:ir.model.button,string:record_create_template_button"
+msgid "Create Template"
+msgstr "Crea una plantilla"
+
+msgctxt ""
+"model:ir.model.button,string:record_open_affected_open_purchases_button"
+msgid "Affected Open Purchases"
+msgstr "Compres obertes afectades"
+
+msgctxt "model:ir.model.button,string:record_open_draft_purchases_button"
+msgid "Draft Purchases"
+msgstr "Compres en esborrany"
+
+msgctxt "model:ir.model.button,string:record_open_past_purchases_button"
+msgid "Past Purchases"
+msgstr "Compres anteriors"
+
+msgctxt ""
+"model:ir.model.button,string:record_open_pending_receipt_purchases_button"
+msgid "Pending Receipt Purchases"
+msgstr "Compres pendents de rebre"
+
+msgctxt "model:ir.model.button,string:record_set_state_approved_button"
+msgid "Approved"
+msgstr "Aprovat"
+
+msgctxt "model:ir.model.button,string:record_set_state_conditional_button"
+msgid "Conditional"
+msgstr "Condicional"
+
+msgctxt "model:ir.model.button,string:record_set_state_draft_button"
+msgid "Draft"
+msgstr "Torna a l'esborrany"
+
+msgctxt "model:ir.model.button,string:record_set_state_expired_button"
+msgid "Expired"
+msgstr "Caducat"
+
+msgctxt ""
+"model:ir.model.button,string:record_set_state_pending_documents_button"
+msgid "Pending Documents"
+msgstr "Pendent de documentació"
+
+msgctxt "model:ir.model.button,string:record_set_state_rejected_button"
+msgid "Rejected"
+msgstr "Rebutjat"
+
+msgctxt "model:ir.model.button,string:record_set_state_suspended_button"
+msgid "Suspended"
+msgstr "Suspès"
+
+msgctxt "model:ir.model.button,string:record_set_state_withdrawn_button"
+msgid "Withdrawn"
+msgstr "Retirat"
+
+msgctxt "model:ir.model.button,string:requirement_new_version_button"
+msgid "New Version"
+msgstr "Nova versió"
+
+msgctxt ""
+"model:ir.rule.group,name:rule_group_compliance_template_certificate_company"
+msgid "User in companies"
+msgstr "Usuari a les empreses"
+
+msgctxt "model:ir.rule.group,name:rule_group_compliance_template_company"
+msgid "User in companies"
+msgstr "Usuari a les empreses"
+
+msgctxt ""
+"model:ir.rule.group,name:rule_group_compliance_template_food_analysis_company"
+msgid "User in companies"
+msgstr "Usuari a les empreses"
+
+msgctxt ""
+"model:ir.rule.group,name:rule_group_compliance_template_packaging_compliance_company"
+msgid "User in companies"
+msgstr "Usuari a les empreses"
+
+msgctxt ""
+"model:ir.rule.group,name:rule_group_compliance_template_packaging_migration_test_company"
+msgid "User in companies"
+msgstr "Usuari a les empreses"
+
+msgctxt ""
+"model:ir.rule.group,name:rule_group_compliance_template_requirement_company"
+msgid "User in companies"
+msgstr "Usuari a les empreses"
+
+msgctxt "model:ir.rule.group,name:rule_group_food_allergen_company"
+msgid "User in companies"
+msgstr "Usuari a les empreses"
+
+msgctxt "model:ir.rule.group,name:rule_group_food_analysis_company"
+msgid "User in companies"
+msgstr "Usuari a les empreses"
+
+msgctxt "model:ir.rule.group,name:rule_group_food_health_registration_company"
+msgid "User in companies"
+msgstr "Usuari a les empreses"
+
+msgctxt "model:ir.rule.group,name:rule_group_food_origin_company"
+msgid "User in companies"
+msgstr "Usuari a les empreses"
+
+msgctxt "model:ir.rule.group,name:rule_group_packaging_compliance_company"
+msgid "User in companies"
+msgstr "Usuari a les empreses"
+
+msgctxt "model:ir.rule.group,name:rule_group_packaging_family_company"
+msgid "User in companies"
+msgstr "Usuari a les empreses"
+
+msgctxt "model:ir.rule.group,name:rule_group_packaging_migration_test_company"
+msgid "User in companies"
+msgstr "Usuari a les empreses"
+
+msgctxt "model:ir.rule.group,name:rule_group_packaging_specification_company"
+msgid "User in companies"
+msgstr "Usuari a les empreses"
+
+msgctxt "model:ir.rule.group,name:rule_group_record_company"
+msgid "User in companies"
+msgstr "Usuari a les empreses"
+
+msgctxt "model:purchase.configuration.supplier_compliance,string:"
+msgid "Purchase Configuration Supplier Compliance"
+msgstr "Configuració d'homologació de proveïdors en compres"
+
+msgctxt "model:supplier.compliance.certificate,string:"
+msgid "Supplier Compliance Certificate"
+msgstr "Certificat"
+
+msgctxt "model:supplier.compliance.certificate.version,string:"
+msgid "Supplier Compliance Certificate Version"
+msgstr "Versió de certificat"
+
+msgctxt "model:supplier.compliance.food.allergen,string:"
+msgid "Supplier Compliance Food Allergen"
+msgstr "Al·lergen alimentari"
+
+msgctxt "model:supplier.compliance.food.allergen.type,string:"
+msgid "Supplier Compliance Food Allergen Type"
+msgstr "Tipus d'al·lergen alimentari"
+
+msgctxt "model:supplier.compliance.food.analysis,string:"
+msgid "Supplier Compliance Food Analysis"
+msgstr "Anàlisi alimentària"
+
+msgctxt "model:supplier.compliance.food.analysis.version,string:"
+msgid "Supplier Compliance Food Analysis Version"
+msgstr "Versió d'anàlisi alimentària"
+
+msgctxt "model:supplier.compliance.food.health_registration,string:"
+msgid "Supplier Compliance Food Health Registration"
+msgstr "Registre sanitari alimentari"
+
+msgctxt "model:supplier.compliance.food.health_registration.version,string:"
+msgid "Supplier Compliance Food Health Registration Version"
+msgstr "Versió de registre sanitari alimentari"
+
+msgctxt "model:supplier.compliance.food.origin,string:"
+msgid "Supplier Compliance Food Origin"
+msgstr "Origen alimentari"
+
+msgctxt "model:supplier.compliance.food.origin.version,string:"
+msgid "Supplier Compliance Food Origin Version"
+msgstr "Versió d'origen alimentari"
+
+msgctxt "model:supplier.compliance.packaging.compliance,string:"
+msgid "Supplier Compliance Packaging Compliance"
+msgstr "Conformitat d'envàs"
+
+msgctxt "model:supplier.compliance.packaging.compliance.version,string:"
+msgid "Supplier Compliance Packaging Compliance Version"
+msgstr "Versió de conformitat d'envàs"
+
+msgctxt "model:supplier.compliance.packaging.family,string:"
+msgid "Supplier Compliance Packaging Family"
+msgstr "Família d'envasos"
+
+msgctxt "model:supplier.compliance.packaging.migration_test,string:"
+msgid "Supplier Compliance Packaging Migration Test"
+msgstr "Assaig de migració d'envàs"
+
+msgctxt "model:supplier.compliance.packaging.migration_test.version,string:"
+msgid "Supplier Compliance Packaging Migration Test Version"
+msgstr "Versió d'assaig de migració d'envàs"
+
+msgctxt "model:supplier.compliance.packaging.specification,string:"
+msgid "Supplier Compliance Packaging Specification"
+msgstr "Especificació d'envàs"
+
+msgctxt "model:supplier.compliance.record,string:"
+msgid "Supplier Compliance Record"
+msgstr "Registre d'homologació"
+
+msgctxt "model:supplier.compliance.record.state.history,string:"
+msgid "Supplier Compliance Record State History"
+msgstr "Historial d'estats del registre d'homologació"
+
+msgctxt "model:supplier.compliance.requirement,string:"
+msgid "Supplier Compliance Requirement"
+msgstr "Requisit"
+
+msgctxt "model:supplier.compliance.requirement.type,string:"
+msgid "Supplier Compliance Requirement Type"
+msgstr "Tipus de requisit"
+
+msgctxt "model:supplier.compliance.requirement.version,string:"
+msgid "Supplier Compliance Requirement Version"
+msgstr "Versió de requisit"
+
+msgctxt "model:supplier.compliance.scheme,string:"
+msgid "Supplier Compliance Scheme"
+msgstr "Esquema de certificació"
+
+msgctxt "model:supplier.compliance.scope.type,string:"
+msgid "Supplier Compliance Scope Type"
+msgstr "Tipus d'abast"
+
+msgctxt "model:supplier.compliance.template,string:"
+msgid "Supplier Compliance Template"
+msgstr "Plantilla d'homologació de proveïdors"
+
+msgctxt "model:supplier.compliance.template.certificate,string:"
+msgid "Supplier Compliance Template Certificate"
+msgstr "Certificat de la plantilla d'homologació"
+
+msgctxt "model:supplier.compliance.template.food.analysis,string:"
+msgid "Supplier Compliance Template Food Analysis"
+msgstr "Anàlisi alimentària de la plantilla d'homologació"
+
+msgctxt "model:supplier.compliance.template.packaging.compliance,string:"
+msgid "Supplier Compliance Template Packaging Compliance"
+msgstr "Conformitat de l'envàs de la plantilla d'homologació"
+
+msgctxt "model:supplier.compliance.template.packaging.migration_test,string:"
+msgid "Supplier Compliance Template Packaging Migration Test"
+msgstr "Assaig de migració de l'envàs de la plantilla d'homologació"
+
+msgctxt "model:supplier.compliance.template.requirement,string:"
+msgid "Supplier Compliance Template Requirement"
+msgstr "Requisit de la plantilla d'homologació"
+
+msgctxt ""
+"selection:supplier.compliance.food.health_registration.version,state:"
+msgid "Draft"
+msgstr "Esborrany"
+
+msgctxt ""
+"selection:supplier.compliance.food.health_registration.version,state:"
+msgid "Expired"
+msgstr "Caducat"
+
+msgctxt ""
+"selection:supplier.compliance.food.health_registration.version,state:"
+msgid "Obsolete"
+msgstr "Obsolet"
+
+msgctxt ""
+"selection:supplier.compliance.food.health_registration.version,state:"
+msgid "Valid"
+msgstr "Vigent"
+
+msgctxt "selection:supplier.compliance.packaging.compliance.version,status:"
+msgid "Expired"
+msgstr "Caducat"
+
+msgctxt "selection:supplier.compliance.packaging.compliance.version,status:"
+msgid "Pending"
+msgstr "Pendent"
+
+msgctxt "selection:supplier.compliance.packaging.compliance.version,status:"
+msgid "Rejected"
+msgstr "Rebutjat"
+
+msgctxt "selection:supplier.compliance.packaging.compliance.version,status:"
+msgid "Superseded"
+msgstr "Substituït"
+
+msgctxt "selection:supplier.compliance.packaging.compliance.version,status:"
+msgid "Valid"
+msgstr "Vigent"
+
+msgctxt ""
+"selection:supplier.compliance.packaging.migration_test.version,migration_type:"
+msgid "Global Migration"
+msgstr "Migració global"
+
+msgctxt ""
+"selection:supplier.compliance.packaging.migration_test.version,migration_type:"
+msgid "Heavy Metals"
+msgstr "Metalls pesants"
+
+msgctxt ""
+"selection:supplier.compliance.packaging.migration_test.version,migration_type:"
+msgid "Other"
+msgstr "Un altre"
+
+msgctxt ""
+"selection:supplier.compliance.packaging.migration_test.version,migration_type:"
+msgid "Printing Inks"
+msgstr "Tintes d'impressió"
+
+msgctxt ""
+"selection:supplier.compliance.packaging.migration_test.version,migration_type:"
+msgid "Specific Migration"
+msgstr "Migració específica"
+
+msgctxt "selection:supplier.compliance.requirement.version,status:"
+msgid "Expired"
+msgstr "Caducat"
+
+msgctxt "selection:supplier.compliance.requirement.version,status:"
+msgid "Missing"
+msgstr "Falta"
+
+msgctxt "selection:supplier.compliance.requirement.version,status:"
+msgid "Not Applicable"
+msgstr "No és aplicable"
+
+msgctxt "selection:supplier.compliance.requirement.version,status:"
+msgid "Pending"
+msgstr "Pendent"
+
+msgctxt "selection:supplier.compliance.requirement.version,status:"
+msgid "Valid"
+msgstr "Vigent"
+
+msgctxt ""
+"selection:supplier.compliance.template.packaging.migration_test,migration_type:"
+msgid "Global Migration"
+msgstr "Migració global"
+
+msgctxt ""
+"selection:supplier.compliance.template.packaging.migration_test,migration_type:"
+msgid "Heavy Metals"
+msgstr "Metalls pesants"
+
+msgctxt ""
+"selection:supplier.compliance.template.packaging.migration_test,migration_type:"
+msgid "Other"
+msgstr "Un altre"
+
+msgctxt ""
+"selection:supplier.compliance.template.packaging.migration_test,migration_type:"
+msgid "Printing Inks"
+msgstr "Tintes d'impressió"
+
+msgctxt ""
+"selection:supplier.compliance.template.packaging.migration_test,migration_type:"
+msgid "Specific Migration"
+msgstr "Migració específica"
+
+msgctxt "view:party.party:"
+msgid "Compliance"
+msgstr "Homologació"
+
+msgctxt "view:product.template:"
+msgid "Compliance"
+msgstr "Homologació"
+
+msgctxt "view:purchase.product_supplier:"
+msgid "Compliance"
+msgstr "Homologació"
+
+msgctxt "view:supplier.compliance.certificate.version:"
+msgid "Notes"
+msgstr "Notes"
+
+msgctxt "view:supplier.compliance.certificate.version:"
+msgid "Scope"
+msgstr "Abast"
+
+msgctxt "view:supplier.compliance.food.allergen.type:"
+msgid "Description"
+msgstr "Descripció"
+
+msgctxt "view:supplier.compliance.food.allergen:"
+msgid "Notes"
+msgstr "Notes"
+
+msgctxt "view:supplier.compliance.food.analysis.version:"
+msgid "Notes"
+msgstr "Notes"
+
+msgctxt "view:supplier.compliance.food.health_registration.version:"
+msgid "Notes"
+msgstr "Notes"
+
+msgctxt "view:supplier.compliance.food.origin.version:"
+msgid "Notes"
+msgstr "Notes"
+
+msgctxt "view:supplier.compliance.packaging.compliance.version:"
+msgid "Covered Materials"
+msgstr "Materials coberts"
+
+msgctxt "view:supplier.compliance.packaging.compliance.version:"
+msgid "Notes"
+msgstr "Notes"
+
+msgctxt "view:supplier.compliance.packaging.compliance.version:"
+msgid "Restrictions"
+msgstr "Restriccions"
+
+msgctxt "view:supplier.compliance.packaging.family:"
+msgid "Notes"
+msgstr "Notes"
+
+msgctxt "view:supplier.compliance.packaging.migration_test.version:"
+msgid "Notes"
+msgstr "Notes"
+
+msgctxt "view:supplier.compliance.packaging.specification:"
+msgid "Notes"
+msgstr "Notes"
+
+msgctxt "view:supplier.compliance.requirement.type:"
+msgid "Description"
+msgstr "Descripció"
+
+msgctxt "view:supplier.compliance.requirement.version:"
+msgid "Notes"
+msgstr "Notes"
+
+msgctxt "view:supplier.compliance.scheme:"
+msgid "Description"
+msgstr "Descripció"
+
+msgctxt "view:supplier.compliance.scope.type:"
+msgid "Description"
+msgstr "Descripció"
+
+msgctxt "view:supplier.compliance.template:"
+msgid "Notes"
+msgstr "Notes"
